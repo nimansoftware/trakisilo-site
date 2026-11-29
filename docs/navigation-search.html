@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Navigation, command palette, and search — Trakisilo Documentation</title>
+<meta name="description" content="Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation." />
+<link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/navigation-search.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Navigation, command palette, and search — Trakisilo Documentation" />
+<meta property="og:description" content="Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/navigation-search.html" />
+<meta property="og:image" content="https://nkunal1992.github.io/Trakisilo-site/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Navigation, command palette, and search — Trakisilo Documentation","description":"Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a class="on" href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#start">Start here</a><span>/</span><b>Navigation, command palette, and search</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">7 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Navigation, command palette, and search</h1>
+        <p class="lead">Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation.</p>
+      </header>
+      <p class="doc-intro">Trakisilo uses the same navigation grammar everywhere: a left activity rail for views, contextual rails inside views, right-click menus on objects, drag-and-drop for ordering, and one keyboard-driven palette for jumping or acting.</p>
+<figure class="doc-media frame"><img src="../assets/p/search.webp" data-src-light="../assets/p-light/search.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Global search results in Trakisilo with matches grouped by surface" /><figcaption>Global search groups hits by surface and opens the matching object in place.</figcaption></figure>
+<h2 id="views">Views and rails</h2>
+<p>Click an activity-rail icon to open Board, Chronicle, Clips, Calendar, Time, or Processes. Settings and Help are at the bottom. In Board, the board rail lists boards and groups; drag boards to reorder them or move them into groups, and drag group headers to rearrange the outline.</p>
+<p>Click the Board icon again, or press <kbd>⌘\</kbd>, to hide and show the board rail. Right-click a board for icon, color, archive, export, and other actions. Inbox is the default board and cannot be deleted.</p>
+<h2 id="command-palette">Command palette</h2>
+<p>Press <kbd>⌘K</kbd> anywhere. The palette can jump to boards, cards, clips, chronicles, documents, and processes, and it can run actions such as creating a card, creating a clip, creating a chronicle, or starting/stopping the timer. When the input is empty, recent picks appear in a Recent group.</p>
+<ol class="doc-steps">
+<li>Press <kbd>⌘K</kbd>.</li>
+<li>Type a few letters of the object or action you want.</li>
+<li>Use the highlighted result to open it or run the action.</li>
+<li>Press <kbd>Esc</kbd> to dismiss without changing context.</li>
+</ol>
+<div class="callout"><b>Search terms.</b> Palette terms can be in any order: typing words such as <b>Anthem Load</b> finds either term in the target text, case-insensitively, including inflected forms such as load/loading where supported. No wildcard characters are needed.</div>
+<h2 id="global-search">Global search</h2>
+<p>Global search covers cards, clips, comments, board documents, chronicle entries, and indexed attachment content such as mail and spreadsheets. Open it from the magnifier at the bottom of the activity rail or through <kbd>⌘K</kbd>.</p>
+<p>Multi-word global-search queries behave differently from loose keyword search: they match the exact phrase case-insensitively, allowing punctuation between words. For example, <b>anthem load 5.3</b> finds places where those words appear together rather than every unrelated “anthem” or “load”.</p>
+<ol class="doc-steps">
+<li>Open search and type the phrase, title, or attachment text you remember.</li>
+<li>Pick a result. Trakisilo jumps to the containing card, comment, document, chronicle, clip, or attachment viewer.</li>
+<li>The results rail opens on the right with every hit grouped by surface. Use ▲▼ or click a row to move between matches.</li>
+<li>The find bar at the bottom right counts hits in the current view; the active hit is highlighted amber. Use ✕ to clear the marks.</li>
+</ol>
+<h2 id="notifications">Notifications and due work</h2>
+<p>The bell at the bottom of the activity rail collects overdue and upcoming due cards across every board, plus a shortcut to the running timer. Its badge counts cards due today or already overdue. Click a card in the notification list to open it directly.</p>
+<h2 id="card-details">Card details and window preferences</h2>
+<p>Clicking a card opens full details: title, rich description, checklist, labels, comments, attachments, links, due date, estimate, priority, and color. Settings → Appearance controls whether card details dock on the right or open centered as a dialog.</p>
+<h2 id="context-drag">Context menus and drag-and-drop</h2>
+<p>Right-click (or Ctrl-click) cards, chips, tabs, days, rows, document entries, and many other objects to see what they can do. On selected text the menu is Copy; on an image or rendered canvas/mermaid diagram, <b>Copy image</b> copies a PNG.</p>
+<p>Drag cards, columns by their ⋮⋮ grip, boards, tabs, and due-date chips to reorder or reschedule. A line or highlight marks the drop target.</p>
+<ul class="check-list">
+<li>Use <kbd>⌘K</kbd> when you know part of a name or want an action.</li>
+<li>Use global search when you remember content rather than location.</li>
+<li>Use the notification bell when time is the organizing principle.</li>
+<li>Use right-click when you do not know what actions an object supports.</li>
+</ul>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="getting-started.html"><b>Get started with Trakisilo</b><span>Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.</span></a><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="shortcuts-power-users.html"><b>Keyboard shortcuts and power-user workflows</b><span>Learn the global shortcuts, editor shortcuts, keyboard navigation, context-menu keys, and low-friction workflows that make Trakisilo fast.</span></a></div></section>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <a href="getting-started.html">← Get started with Trakisilo</a>
+        <span></span>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#views">Views and rails</a><a href="#command-palette">Command palette</a><a href="#global-search">Global search</a><a href="#notifications">Notifications and due work</a><a href="#card-details">Card details and window preferences</a><a href="#context-drag">Context menus and drag-and-drop</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261129-1" defer></script>
+</body>
+</html>

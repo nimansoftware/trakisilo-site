@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Get started with Trakisilo — Trakisilo Documentation</title>
+<meta name="description" content="Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model." />
+<link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/getting-started.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Get started with Trakisilo — Trakisilo Documentation" />
+<meta property="og:description" content="Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/getting-started.html" />
+<meta property="og:image" content="https://nkunal1992.github.io/Trakisilo-site/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Get started with Trakisilo — Trakisilo Documentation","description":"Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a class="on" href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#start">Start here</a><span>/</span><b>Get started with Trakisilo</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Start here</span><span class="doc-minutes">6 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Get started with Trakisilo</h1>
+        <p class="lead">Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.</p>
+      </header>
+      <p class="doc-intro">Trakisilo is a private desktop workspace that combines kanban boards, rich documents, saved clips, time tracking, calendar, repeatable processes, and chronicle journals. It is free, offline-first, and requires no account.</p>
+<figure class="doc-media frame"><img src="../assets/p/kanban.webp" data-src-light="../assets/p-light/kanban.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trakisilo kanban workspace showing the activity rail, board rail, columns, cards, and card menu" /><figcaption>The Trakisilo workspace: views on the activity rail, boards in the board rail, and cards moving through columns.</figcaption></figure>
+<h2 id="install">1. Install the app</h2>
+<ol class="doc-steps">
+<li>Open the <a href="../download.html">download page</a>.</li>
+<li>On Windows, install from the Microsoft Store. Windows 10 version 1809 or later and Windows 11 are supported on x64 and ARM64.</li>
+<li>On macOS, use the universal DMG or <code>brew install --cask nkunal1992/tap/trakisilo</code>. macOS 10.15 or later is supported on Apple Silicon and Intel.</li>
+</ol>
+<div class="callout warning"><b>macOS first launch.</b> The macOS build is unsigned, so the first launch of each version needs the one-time <b>Open Anyway</b> approval in System Settings → Privacy &amp; Security. The detailed walkthrough is on the <a href="../download.html#mac-first-launch">download page</a>.</div>
+<h2 id="workspace">2. Understand the workspace</h2>
+<p>The left activity rail is the top-level navigation. Board, Chronicle, Clips, Calendar, Time, and Processes are separate views; Settings and Help sit at the bottom of the same rail. Inside Board, a second rail lists your boards and board groups.</p>
+<table class="doc-table"><thead><tr><th>Surface</th><th>What it holds</th><th>Typical use</th></tr></thead><tbody>
+<tr><td>Board</td><td>Cards, columns, attachments, board documents.</td><td>Plan and execute work.</td></tr>
+<tr><td>Clips</td><td>Reusable text, code, links, files, images, templates, and forms.</td><td>Save once, paste anywhere.</td></tr>
+<tr><td>Time + Calendar</td><td>Timers, timesheets, reports, leave days, due work.</td><td>Track where time went and what is due.</td></tr>
+<tr><td>Processes</td><td>Reusable checklist templates and saved runs.</td><td>Repeat a procedure the same way every time.</td></tr>
+<tr><td>Chronicle</td><td>Append-only dated logs with typed entries and sections.</td><td>Remember decisions, releases, incidents, and context.</td></tr>
+</tbody></table>
+<h2 id="first-card">3. Create your first useful unit of work</h2>
+<ol class="doc-steps">
+<li>Open <b>Board</b> and use the default Inbox board, or create a board for a project.</li>
+<li>Add a card in a column. Type a title such as <b>Prepare launch checklist</b>.</li>
+<li>Open the card and add a description, subtasks, a due date, labels, comments, or attachments.</li>
+<li>Type a date hashtag in a title when useful: <code>#tomorrow</code>, <code>#friday</code>, or <code>#2026-12-05</code> schedules the card as it is created.</li>
+<li>Press <kbd>⌘K</kbd> and find the card again by name. On Windows, use <kbd>Ctrl</kbd> instead of <kbd>⌘</kbd> for the same app shortcuts.</li>
+</ol>
+<h2 id="offline">4. Know where your data lives</h2>
+<p>Trakisilo is local-first. Workspace data is stored in a local SQLite database plus an attachments folder under the app data location. There is no account, cloud sync service, or server component. You can use the app offline; features do not depend on signing in.</p>
+<p>Local-first also means backups are your responsibility. Trakisilo includes automatic snapshots and manual export/import in Settings → Data. Configure them before the workspace becomes important; see <a href="data-backup-settings.html">Data, backup, restore, and settings</a>.</p>
+<h2 id="first-workflow">5. A recommended first hour</h2>
+<ul class="check-list">
+<li>Create one board and three cards you already understand.</li>
+<li>Open a card and try the rich description editor — type <code>/</code> for blocks.</li>
+<li>Save one reusable piece of text in Clips and paste it with the quick-paste picker.</li>
+<li>Start a timer from a card, stop it, and find the entry in Time.</li>
+<li>Create a Chronicle entry recording what you set up and why.</li>
+<li>Open Settings → Data and choose a backup folder.</li>
+</ul>
+<div class="callout success"><b>Next.</b> Learn the shared navigation and search model in <a href="navigation-search.html">Navigation, command palette, and search</a>, then build your planning system in <a href="kanban-boards-cards.html">Kanban boards and cards</a>.</div>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="navigation-search.html"><b>Navigation, command palette, and search</b><span>Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation.</span></a><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="data-backup-settings.html"><b>Data, backup, restore, and settings</b><span>Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.</span></a><a href="troubleshooting-platform.html"><b>Troubleshooting and platform notes</b><span>Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs.</span></a></div></section>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <span></span>
+        <a href="navigation-search.html">Navigation, command palette, and search →</a>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#install">1. Install the app</a><a href="#workspace">2. Understand the workspace</a><a href="#first-card">3. Create your first useful unit of work</a><a href="#offline">4. Know where your data lives</a><a href="#first-workflow">5. A recommended first hour</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261129-1" defer></script>
+</body>
+</html>

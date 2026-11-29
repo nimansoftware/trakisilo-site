@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Processes and repeatable runs — Trakisilo Documentation</title>
+<meta name="description" content="Turn repeat work into templates with phases, form fields, conditional steps, and pitfalls; execute runs with notes, verification, pause/resume, and saved history." />
+<link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/processes.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Processes and repeatable runs — Trakisilo Documentation" />
+<meta property="og:description" content="Turn repeat work into templates with phases, form fields, conditional steps, and pitfalls; execute runs with notes, verification, pause/resume, and saved history." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/processes.html" />
+<meta property="og:image" content="https://nkunal1992.github.io/Trakisilo-site/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Processes and repeatable runs — Trakisilo Documentation","description":"Turn repeat work into templates with phases, form fields, conditional steps, and pitfalls; execute runs with notes, verification, pause/resume, and saved history.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a class="on" href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#flow">Capture and repeat</a><span>/</span><b>Processes and repeatable runs</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">6 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Processes and repeatable runs</h1>
+        <p class="lead">Turn repeat work into templates with phases, form fields, conditional steps, and pitfalls; execute runs with notes, verification, pause/resume, and saved history.</p>
+      </header>
+      <p class="doc-intro">Processes are reusable checklists for work that must happen the same way every time. Templates capture the gold standard once; runs execute it step by step and remain in history.</p>
+<figure class="doc-media frame"><img src="../assets/p/process.webp" data-src-light="../assets/p-light/process.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trakisilo process template and run execution view" /><figcaption>Templates describe the procedure; runs are the saved execution of that procedure.</figcaption></figure>
+<h2 id="templates">Create a template</h2>
+<ol class="doc-steps">
+<li>Open Processes.</li>
+<li>Choose <b>New process</b> and use the wizard, or start from a starter template.</li>
+<li>Model phases, steps, form fields, conditional steps, and pitfalls.</li>
+<li>Write steps as actions a future operator can verify, not vague reminders.</li>
+</ol>
+<table class="doc-table"><thead><tr><th>Template element</th><th>Purpose</th></tr></thead><tbody>
+<tr><td>Phases</td><td>Group the procedure into meaningful stages.</td></tr>
+<tr><td>Form fields</td><td>Capture run-specific input instead of editing the template each time.</td></tr>
+<tr><td>Conditional steps</td><td>Show steps only when the run's answers or context require them.</td></tr>
+<tr><td>Pitfalls</td><td>Keep known failure modes beside the procedure that avoids them.</td></tr>
+</tbody></table>
+<h2 id="runs">Execute a run</h2>
+<p>Pick a process and choose ▶ <b>Run</b>. During the run, tick steps, add notes, verify work, and pause/resume when the work is interrupted. Every run is saved to history.</p>
+<p><b>Stop steps</b> block progress until done. Use them for gates such as sign-off, backup confirmation, publication checks, or any point where continuing early would create risk.</p>
+<h2 id="design">Design a process that survives real use</h2>
+<ul class="check-list">
+<li>Template text should describe the stable procedure; form fields should capture what changes per run.</li>
+<li>Use conditional steps for branching instead of maintaining multiple near-duplicate templates.</li>
+<li>Make verification explicit: “confirm the file exists” is more useful than “do backup”.</li>
+<li>Record pitfalls where the operator will see them, not in a separate document nobody opens.</li>
+<li>Review completed runs and improve the template when a note repeats.</li>
+</ul>
+<div class="callout success"><b>Processes versus cards.</b> Use a card for one piece of work. Use a process when the value is in repeating the procedure correctly — release checklists, onboarding, monthly close, publishing, or operational verification.</div>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="chronicle-journals.html"><b>Chronicle journals and sections</b><span>Keep append-only dated logs for releases, decisions, risks, incidents, and project memory; organize sections, comment on entries, filter feeds, and export the record.</span></a><a href="shortcuts-power-users.html"><b>Keyboard shortcuts and power-user workflows</b><span>Learn the global shortcuts, editor shortcuts, keyboard navigation, context-menu keys, and low-friction workflows that make Trakisilo fast.</span></a></div></section>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <a href="time-tracking-calendar.html">← Time tracking, leave, reports, and calendar</a>
+        <a href="chronicle-journals.html">Chronicle journals and sections →</a>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#templates">Create a template</a><a href="#runs">Execute a run</a><a href="#design">Design a process that survives real use</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261129-1" defer></script>
+</body>
+</html>

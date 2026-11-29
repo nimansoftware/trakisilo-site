@@ -43,6 +43,13 @@ Env vars on `record-trailer.sh`: `TRAILER_OUT` (output dir), `TRAILER_CAPTIONS=0
 (no baked caption overlay), `TRAILER_KEEP_CHROME=1` (skip the traffic-light
 delogo pass), `E2E_THEME=dark|light` (forces app theme via localStorage).
 
+## Documentation center
+
+`docs.html` and `docs/*.html` are generated — edit `docs-content/*.mjs` /
+`docs-data.mjs`, then run `node build-docs.mjs` and commit the regenerated HTML
+plus `sitemap.xml`. Never hand-edit the generated output. Product claims must
+still be checked against `../Trakisilo/src/lib/guide.tsx` or app source.
+
 ## macOS download page
 
 `download.html` has `<span data-mac-version|mac-size|mac-sha|mac-date>` markers —
@@ -69,5 +76,6 @@ e2e pipeline). DMG assets live on GitHub Releases under the stable name
 ## Link check
 
 ```
-cd tools && bash check-links.sh    # lints both pages against the live site
+cd tools && bash check-links.sh    # lints every page + asset against the live site
+# pre-merge only: CHECK_LIVE=0 bash check-links.sh skips the not-yet-deployed URL check
 ```

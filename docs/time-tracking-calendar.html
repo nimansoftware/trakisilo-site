@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Time tracking, leave, reports, and calendar — Trakisilo Documentation</title>
+<meta name="description" content="Run timers tied to cards or projects, log time in the weekly timesheet, review reports and CSV export, mark leave, and read due work plus time on the calendar." />
+<link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/time-tracking-calendar.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Time tracking, leave, reports, and calendar — Trakisilo Documentation" />
+<meta property="og:description" content="Run timers tied to cards or projects, log time in the weekly timesheet, review reports and CSV export, mark leave, and read due work plus time on the calendar." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/time-tracking-calendar.html" />
+<meta property="og:image" content="https://nkunal1992.github.io/Trakisilo-site/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Time tracking, leave, reports, and calendar — Trakisilo Documentation","description":"Run timers tied to cards or projects, log time in the weekly timesheet, review reports and CSV export, mark leave, and read due work plus time on the calendar.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a class="on" href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#flow">Capture and repeat</a><span>/</span><b>Time tracking, leave, reports, and calendar</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">7 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Time tracking, leave, reports, and calendar</h1>
+        <p class="lead">Run timers tied to cards or projects, log time in the weekly timesheet, review reports and CSV export, mark leave, and read due work plus time on the calendar.</p>
+      </header>
+      <p class="doc-intro">Trakisilo connects planned work and actual time. Start a timer from a card or the Time view, correct or add entries in the weekly timesheet, then read totals and deadlines in reports and Calendar.</p>
+<figure class="doc-media frame"><img src="../assets/p/time.webp" data-src-light="../assets/p-light/time.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trakisilo time tracking view with timer, timesheet, and reports" /><figcaption>Timers, manual time entries, reports, and leave share the Time and Calendar surfaces.</figcaption></figure>
+<h2 id="timer">Start and follow the timer</h2>
+<p>A running timer is tied to a card or project. Start it from the ▶ action on a card, in the Time view, or through <kbd>⌘K</kbd> → Start timer. A timer pill follows you across views, and the notification bell includes a shortcut to the running timer.</p>
+<ol class="doc-steps">
+<li>Open the card or project you are working on.</li>
+<li>Start the timer before switching away.</li>
+<li>Use the persistent pill or command palette to stop it when done.</li>
+<li>Inspect the resulting entry in Time and adjust it there if needed.</li>
+</ol>
+<h2 id="timesheet">Weekly timesheet</h2>
+<p>The Timesheet tab is a weekly grid. Click a day cell to log time directly. Identical entries collapse into ×N groups so repeated work stays readable. Entries spanning midnight credit each day with its share rather than assigning the whole duration to the start or end day.</p>
+<h2 id="reports">Reports and export</h2>
+<p>Time → Reports shows totals, per-project share, and 14-day bars. CSV export is available when the numbers need to move into payroll, billing, analysis, or another spreadsheet workflow.</p>
+<h2 id="leave">Leave days</h2>
+<p>Mark a day as leave from the calendar day context menu or a timesheet day header → <b>Mark as Leave</b>. Leave days appear hatched on the calendar and carry a 🌴 header on the timesheet, separating planned absence from low-productivity days.</p>
+<h2 id="calendar">Calendar</h2>
+<p>Calendar shows deadlines and logged time on one grid. Month and week views are available. Due tasks and time entries appear together, tinted by the board they belong to. Keyboard navigation moves by day with ←/→ and by week with ↑/↓; Enter adds a card on the focused day. ⇧F10 opens the same context menu as right-click for calendar days.</p>
+<h2 id="workflow">A reliable daily loop</h2>
+<ul class="check-list">
+<li>Start the timer from the card you are actually doing, not a generic catch-all where avoidable.</li>
+<li>Use the timesheet for corrections and forgotten time rather than editing history indirectly.</li>
+<li>Mark leave before analyzing a week so absence is not mistaken for missing effort.</li>
+<li>Review Reports at the end of the week and export CSV only when another system needs it.</li>
+<li>Use Calendar for the collision view: what is due versus where time already went.</li>
+</ul>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="navigation-search.html"><b>Navigation, command palette, and search</b><span>Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation.</span></a><a href="data-backup-settings.html"><b>Data, backup, restore, and settings</b><span>Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.</span></a></div></section>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <a href="clips-quick-paste.html">← Clips, quick paste, menus, and tray</a>
+        <a href="processes.html">Processes and repeatable runs →</a>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#timer">Start and follow the timer</a><a href="#timesheet">Weekly timesheet</a><a href="#reports">Reports and export</a><a href="#leave">Leave days</a><a href="#calendar">Calendar</a><a href="#workflow">A reliable daily loop</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261129-1" defer></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Data, backup, restore, and settings — Trakisilo Documentation</title>
+<meta name="description" content="Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app." />
+<link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/data-backup-settings.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Data, backup, restore, and settings — Trakisilo Documentation" />
+<meta property="og:description" content="Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/data-backup-settings.html" />
+<meta property="og:image" content="https://nkunal1992.github.io/Trakisilo-site/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Data, backup, restore, and settings — Trakisilo Documentation","description":"Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a class="on" href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#reference">Data and reference</a><span>/</span><b>Data, backup, restore, and settings</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Reference</span><span class="doc-minutes">8 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Data, backup, restore, and settings</h1>
+        <p class="lead">Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.</p>
+      </header>
+      <p class="doc-intro">Trakisilo is local-first: one local SQLite database plus an attachments folder. There is no account, cloud sync service, or server-side copy. That makes backup configuration an essential part of setup rather than an optional advanced feature.</p>
+<h2 id="storage">Local-first storage</h2>
+<p>Settings → General explains the storage layout. Workspace data lives under the app data location as a SQLite database, with attachments stored beside it in a folder. The app works offline because reads and writes stay on the device.</p>
+<table class="doc-table"><thead><tr><th>Implication</th><th>What it means in practice</th></tr></thead><tbody>
+<tr><td>No account</td><td>You do not sign in, and the app does not need a network session to function.</td></tr>
+<tr><td>No cloud sync</td><td>Data does not automatically appear on another device.</td></tr>
+<tr><td>Local responsibility</td><td>Use Trakisilo backups and, where appropriate, include the backup folder in your normal system backup strategy.</td></tr>
+</tbody></table>
+<h2 id="automatic-backups">Automatic backups</h2>
+<ol class="doc-steps">
+<li>Open Settings → Data.</li>
+<li>Enable <b>Automatic backups</b>.</li>
+<li>Use <b>Choose folder…</b> to pick where backups live; <b>Open</b> reveals that folder.</li>
+<li>Use <b>Back up now</b> for an immediate snapshot before risky changes or updates.</li>
+</ol>
+<p>Automatic snapshots include the database and attachments. The retention policy keeps the last 5 snapshots plus the 15th, 30th, and end-of-month checkpoints, balancing recent recovery with longer-range recovery points.</p>
+<h2 id="restore">Restore a snapshot</h2>
+<p>Settings → Data → <b>Saved backups</b> lists snapshots with Restore actions. Restoring replaces the workspace, but Trakisilo first creates an automatic backup of the current state so the restore itself is not a one-way mistake.</p>
+<ol class="doc-steps">
+<li>Open Settings → Data → Saved backups.</li>
+<li>Choose the snapshot whose date predates the loss or corruption.</li>
+<li>Confirm Restore.</li>
+<li>The app relaunches after a successful restore; inspect the workspace before continuing important work.</li>
+</ol>
+<h2 id="export-import">Manual export and import</h2>
+<p>Use <b>Export a copy</b> for an ad-hoc backup to any location, such as an external drive or a folder included in a system backup. <b>Import backup</b> restores such a copy. This is the correct tool when you intentionally move a workspace between machines; it is not continuous sync.</p>
+<h2 id="recently-deleted">Recently deleted</h2>
+<p>Deleted cards and clips remain in Settings → Recently deleted for 30 days. Restore returns them in full, including subtasks, comments, and attachments where applicable. The delete-forever action purges them early.</p>
+<h2 id="demo">Demo sandbox</h2>
+<p>Settings → Guide → <b>Run the demo</b> opens a throwaway workspace where Trakisilo drives itself through boards, documents, clips, chronicles, time, and processes. Pick a pace — 🐢 Relaxed, 🚶 Normal, or ⚡ Fast — use ←/→ to step manually, Space to pause, and the pill to exit. Demo changes do not touch real data.</p>
+<h2 id="appearance">Appearance and shortcuts</h2>
+<p>Settings → Appearance controls theme (system, dark, or light), accent hue, background preset, ambience (Rich or Calm), contrast, and text size. The quick-paste shortcut lives in Settings → General and can be changed when it conflicts with another app.</p>
+<ul class="check-list">
+<li>Configure automatic backups before importing or creating important data.</li>
+<li>Use manual export before migrations, operating-system reinstalls, or machine replacement.</li>
+<li>Use Recently deleted first when a card or clip disappears.</li>
+<li>Use the demo sandbox for exploration when you do not want to disturb real work.</li>
+</ul>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="getting-started.html"><b>Get started with Trakisilo</b><span>Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.</span></a><a href="troubleshooting-platform.html"><b>Troubleshooting and platform notes</b><span>Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs.</span></a><a href="clips-quick-paste.html"><b>Clips, quick paste, menus, and tray</b><span>Save reusable text, code, links, files, images, templates and forms; paste them anywhere with the floating picker, curated paste menus, or the tray.</span></a></div></section>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <span></span>
+        <a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows →</a>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#storage">Local-first storage</a><a href="#automatic-backups">Automatic backups</a><a href="#restore">Restore a snapshot</a><a href="#export-import">Manual export and import</a><a href="#recently-deleted">Recently deleted</a><a href="#demo">Demo sandbox</a><a href="#appearance">Appearance and shortcuts</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261129-1" defer></script>
+</body>
+</html>

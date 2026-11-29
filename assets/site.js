@@ -111,6 +111,29 @@
     });
   });
 
+
+  // Documentation filter.
+  var docFilter = document.querySelector("[data-doc-filter]");
+  if (docFilter) {
+    var docCards = Array.prototype.slice.call(document.querySelectorAll("[data-doc-card]"));
+    var empty = document.createElement("div");
+    empty.className = "docs-empty";
+    empty.hidden = true;
+    empty.textContent = "No guides match that filter. Try a feature name such as clips, backup, diagram, or chronicle.";
+    var docIndex = document.querySelector(".docs-index");
+    if (docIndex) docIndex.insertBefore(empty, docIndex.firstChild);
+    docFilter.addEventListener("input", function () {
+      var q = docFilter.value.trim().toLowerCase();
+      var shown = 0;
+      docCards.forEach(function (card) {
+        var hit = !q || (card.getAttribute("data-search") || "").indexOf(q) !== -1;
+        card.hidden = !hit;
+        if (hit) shown += 1;
+      });
+      empty.hidden = shown !== 0;
+    });
+  }
+
   // Media theme toggle — every product video carries data-src-light /
   // data-poster-light; the nav toggle swaps sources + posters page-wide
   // and remembers the choice.
