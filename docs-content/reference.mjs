@@ -26,9 +26,9 @@ export const referenceSections = [
 <li>Use <b>Choose folder…</b> to pick where backups live; <b>Open</b> reveals that folder.</li>
 <li>Use <b>Back up now</b> for an immediate snapshot before risky changes or updates.</li>
 </ol>
-<p>Automatic snapshots include the database and attachments. The retention policy keeps the last 5 snapshots plus the 15th, 30th, and end-of-month checkpoints, balancing recent recovery with longer-range recovery points.</p>
+<p>Automatic daily snapshots include the database and the attachments folder. The retention policy keeps the last 5 snapshots plus the 15th, 30th, and end-of-month checkpoints, balancing recent recovery with longer-range recovery points.</p>
 <h2 id="restore">Restore a snapshot</h2>
-<p>Settings → Data → <b>Saved backups</b> lists snapshots with Restore actions. Restoring replaces the workspace, but Trakisilo first creates an automatic backup of the current state so the restore itself is not a one-way mistake.</p>
+<p>Settings → Data → <b>Saved backups</b> lists each snapshot with a Restore action. Restoring replaces the workspace, but Trakisilo first creates an automatic backup of the current state, so the restore itself is not a one-way mistake.</p>
 <ol class="doc-steps">
 <li>Open Settings → Data → Saved backups.</li>
 <li>Choose the snapshot whose date predates the loss or corruption.</li>
@@ -36,13 +36,14 @@ export const referenceSections = [
 <li>The app relaunches after a successful restore; inspect the workspace before continuing important work.</li>
 </ol>
 <h2 id="export-import">Manual export and import</h2>
-<p>Use <b>Export a copy</b> for an ad-hoc backup to any location, such as an external drive or a folder included in a system backup. <b>Import backup</b> restores such a copy. This is the correct tool when you intentionally move a workspace between machines; it is not continuous sync.</p>
+<p>Use <b>Export a copy</b> for an ad-hoc backup to any location — an external drive or a folder included in a system backup. <b>Import backup</b> restores such a copy. This is the correct tool when you intentionally move a workspace between machines; it is not continuous sync.</p>
 <h2 id="recently-deleted">Recently deleted</h2>
-<p>Deleted cards and clips remain in Settings → Recently deleted for 30 days. Restore returns them in full, including subtasks, comments, and attachments where applicable. The delete-forever action purges them early.</p>
+<p>Deleted cards and clips sit in Settings → Recently deleted for 30 days. ↩ restores them in full — subtasks, comments, and attachments included where applicable. 🗑 deletes forever, purging them early.</p>
 <h2 id="demo">Demo sandbox</h2>
-<p>Settings → Guide → <b>Run the demo</b> opens a throwaway workspace where Trakisilo drives itself through boards, documents, clips, chronicles, time, and processes. Pick a pace — 🐢 Relaxed, 🚶 Normal, or ⚡ Fast — use ←/→ to step manually, Space to pause, and the pill to exit. Demo changes do not touch real data.</p>
+<p>Settings → Guide → <b>Run the demo</b> opens a throwaway workspace where Trakisilo drives itself through boards, documents, clips, chronicles, time, and processes. Pick a pace — 🐢 Relaxed, 🚶 Normal, or ⚡ Fast — use ←/→ to step manually, Space to pause, and exit through the pill. Demo changes never touch real data, so it is the safe way to explore or show the app to someone else.</p>
 <h2 id="appearance">Appearance and shortcuts</h2>
-<p>Settings → Appearance controls theme (system, dark, or light), accent hue, background preset, ambience (Rich or Calm), contrast, and text size. The quick-paste shortcut lives in Settings → General and can be changed when it conflicts with another app.</p>
+<p>Settings → Appearance controls theme (system, dark, or light), accent hue, background preset, ambience (Rich or Calm), contrast, and text size — or jump straight to the theme commands through <kbd>⌘K</kbd>. Card details can dock on the right or open centered as a dialog; that preference lives here too.</p>
+<p>The quick-paste shortcut lives in Settings → General and can be changed when it conflicts with another app. The in-app ? panel — press <kbd>?</kbd> — is the same feature guide this documentation is built from, always available offline inside the app.</p>
 <ul class="check-list">
 <li>Configure automatic backups before importing or creating important data.</li>
 <li>Use manual export before migrations, operating-system reinstalls, or machine replacement.</li>
@@ -51,10 +52,10 @@ export const referenceSections = [
 </ul>`
       },
       {
-        slug: 'shortcuts-power-users', kind: 'Reference', minutes: '6 min read',
+        slug: 'shortcuts-power-users', kind: 'Reference', minutes: '8 min read',
         title: 'Keyboard shortcuts and power-user workflows',
-        summary: 'Learn the global shortcuts, editor shortcuts, keyboard navigation, context-menu keys, and low-friction workflows that make Trakisilo fast.',
-        related: ['navigation-search', 'rich-editing', 'clips-quick-paste'],
+        summary: 'The complete shortcut reference: global, editor, board, calendar, spreadsheet, and canvas-diagram keys — plus the mouse and paste power moves.',
+        related: ['navigation-search', 'rich-editing', 'diagrams-math'],
         body: `
 <p class="doc-intro">Trakisilo rewards keyboard-driven work: jump with the command palette, create without reaching for menus, drive rich blocks with shortcuts, and use context menus when the keyboard needs object-specific actions. On Windows, use Ctrl in place of ⌘ for the app shortcuts.</p>
 <h2 id="global">Global and app shortcuts</h2>
@@ -71,30 +72,56 @@ export const referenceSections = [
 </tbody></table>
 <h2 id="editor">Editor shortcuts</h2>
 <table class="doc-table shortcut-table"><thead><tr><th>Keys</th><th>Action</th></tr></thead><tbody>
-<tr><td><kbd>/</kbd></td><td>Open the block menu — callouts, toggles, tables, diagrams, and more.</td></tr>
+<tr><td><kbd>/</kbd></td><td>Open the block menu — every block type, filterable by name or keyword.</td></tr>
 <tr><td><kbd>@</kbd></td><td>Mention a work item as a live status chip.</td></tr>
 <tr><td><kbd>⌘⇧H</kbd></td><td>Highlight selected text.</td></tr>
-<tr><td><kbd>⌘⌥1–3</kbd></td><td>Turn the block into a heading (H1–H3).</td></tr>
+<tr><td><kbd>⌘⌥1</kbd>–<kbd>⌘⌥3</kbd></td><td>Turn the block into a heading (H1–H3).</td></tr>
 <tr><td><kbd>⌘⇧B</kbd></td><td>Turn the block into a quote.</td></tr>
 <tr><td><kbd>⌘⌥C</kbd></td><td>Turn the block into a code block.</td></tr>
 <tr><td><kbd>⌘⇧8</kbd> / <kbd>⌘⇧9</kbd></td><td>Bullet / numbered list.</td></tr>
 <tr><td><kbd>⌘⌥T</kbd> / <kbd>⌘⌥O</kbd></td><td>Toggle / callout — wraps the selected blocks.</td></tr>
 <tr><td><kbd>⌘⌥⇧T</kbd></td><td>Toggle each line — one collapsible row per selected line.</td></tr>
 <tr><td><kbd>⌘⌥0</kbd></td><td>Back to a plain paragraph.</td></tr>
-<tr><td><kbd>Tab</kbd> / <kbd>⇧Tab</kbd></td><td>Indent / lift rows, lists, or outliner lines.</td></tr>
+<tr><td><kbd>Tab</kbd> / <kbd>⇧Tab</kbd></td><td>Indent / lift rows, lists, and outliner lines — a plain line sinks under the toggle above, or indents visually when there is none.</td></tr>
 </tbody></table>
 <h2 id="navigation">Keyboard navigation</h2>
 <table class="doc-table shortcut-table"><thead><tr><th>Keys</th><th>Action</th></tr></thead><tbody>
 <tr><td><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd></td><td>Board — move between cards and subtasks; Enter opens the focused card.</td></tr>
-<tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Calendar — horizontal keys move by day, vertical keys by week; Enter adds a card.</td></tr>
-<tr><td><kbd>⇧F10</kbd></td><td>Open the context menu from the keyboard on calendar days and chronicle sections.</td></tr>
+<tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Calendar — horizontal keys move by day, vertical keys by week; Enter adds a card on the focused day.</td></tr>
+<tr><td><kbd>⇧F10</kbd></td><td>Open the context menu from the keyboard — calendar days, chronicle sections (same as right-click).</td></tr>
 <tr><td><kbd>↑</kbd> <kbd>↓</kbd> <kbd>PgUp</kbd> <kbd>PgDn</kbd></td><td>Time picker dial — ±1 or ±15 minutes; Enter or Space picks the value.</td></tr>
+</tbody></table>
+<h2 id="sheet-keys">Spreadsheet editor shortcuts</h2>
+<table class="doc-table shortcut-table"><thead><tr><th>Keys</th><th>Action</th></tr></thead><tbody>
+<tr><td><kbd>Enter</kbd> <kbd>Tab</kbd> arrows</td><td>Commit the cell and move — past the last row or column grows the sheet.</td></tr>
+<tr><td><kbd>F2</kbd> / double-click</td><td>Edit the cell in place.</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>Clear the selection.</td></tr>
+<tr><td><kbd>⌘X</kbd> <kbd>⌘C</kbd> <kbd>⌘V</kbd></td><td>Cut, copy, paste ranges — internal copies keep styles and formulas.</td></tr>
+<tr><td><kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd></td><td>Undo / redo sheet edits.</td></tr>
+<tr><td><kbd>⌘B</kbd> <kbd>⌘I</kbd> <kbd>⌘U</kbd></td><td>Bold, italic, underline cell formatting.</td></tr>
+<tr><td><kbd>⌘⏎</kbd></td><td>Write the typed value into the whole selection.</td></tr>
+<tr><td><kbd>⌃D</kbd> / <kbd>⌃R</kbd></td><td>Fill down / fill right.</td></tr>
+<tr><td><kbd>F4</kbd></td><td>While editing a formula, cycle the reference's $ anchors.</td></tr>
+<tr><td><kbd>⌘;</kbd> / <kbd>⌘⇧;</kbd></td><td>Stamp today's date / the current time.</td></tr>
+</tbody></table>
+<h2 id="canvas-keys">Visual-diagram canvas shortcuts</h2>
+<p>Press <kbd>?</kbd> inside the canvas editor for its built-in sheet. The essentials:</p>
+<table class="doc-table shortcut-table"><thead><tr><th>Keys</th><th>Action</th></tr></thead><tbody>
+<tr><td>Type</td><td>Edit the selected box.</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>Add the next connected box.</td></tr>
+<tr><td><kbd>Enter</kbd> / <kbd>⌘⏎</kbd></td><td>Edit label / commit editing.</td></tr>
+<tr><td><kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd></td><td>Undo / redo.</td></tr>
+<tr><td><kbd>⌘C</kbd> <kbd>⌘V</kbd> <kbd>⌘X</kbd> <kbd>⌘D</kbd></td><td>Copy, paste, cut, duplicate.</td></tr>
+<tr><td><kbd>⌘A</kbd> / <kbd>⌫</kbd></td><td>Select all / delete selection.</td></tr>
+<tr><td>Arrows</td><td>Nudge 1px — <kbd>⇧</kbd> for 10px.</td></tr>
+<tr><td><kbd>⌥</kbd>drag / <kbd>⇧</kbd>drag</td><td>Duplicate-drag / marquee-select.</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Back / close the editor.</td></tr>
 </tbody></table>
 <h2 id="mouse">Mouse and clipboard power moves</h2>
 <table class="doc-table shortcut-table"><thead><tr><th>Input</th><th>Action</th></tr></thead><tbody>
-<tr><td>Right-click</td><td>Context menu on cards, chips, tabs, days, rows, entries, images, and rendered diagrams.</td></tr>
-<tr><td>Double-click</td><td>Add a card on a board column or calendar day; rename a column when on its name.</td></tr>
-<tr><td>Drag</td><td>Reorder cards, boards, columns, tabs, panels, and other sortable structures.</td></tr>
+<tr><td>Right-click</td><td>Context menu on cards, chips, tabs, days, rows, entries, images, and rendered diagrams — images and diagrams offer Copy image as PNG.</td></tr>
+<tr><td>Double-click</td><td>Add a card on a board column or calendar day; rename a column when on its name; edit a spreadsheet cell in place; label a canvas connector.</td></tr>
+<tr><td>Drag</td><td>Reorder cards, boards, columns, tabs, panels, and other sortable structures — a line or highlight marks the drop point.</td></tr>
 <tr><td>Paste multi-line text</td><td>Create one card or subtask per line in add-card/subtask inputs.</td></tr>
 <tr><td>Shift+paste</td><td>Keep Markdown source literal instead of rendering it.</td></tr>
 </tbody></table>

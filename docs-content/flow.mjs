@@ -13,8 +13,17 @@ export const flowSections = [
         body: `
 <p class="doc-intro">Clips are reusable snippets that stay inside your local workspace: text, code with a language, links, files, images, templates, and forms. Quick paste makes them available from whatever app you are using.</p>
 <figure class="doc-media frame"><img src="../assets/p/quickpaste.webp" data-src-light="../assets/p-light/quickpaste.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trakisilo quick-paste floating picker filtering saved clips" /><figcaption>The quick-paste picker floats over other apps, filters as you type, and pastes or copies the selected clip.</figcaption></figure>
-<h2 id="clips">Organize clips</h2>
-<p>The Clips view is organized as tabs → panels → clips. Click a chip to edit it. Right-click a chip for copy, pin, menu, organization, and other actions. Pin frequent clips so they stay easy to reach. Mark secrets as secret: they render masked as •••••• until explicitly revealed, which makes screen sharing safer.</p>
+<h2 id="clips">Clip types and organization</h2>
+<p>The Clips view is organized as tabs → panels → clips. Clips come in several types, each rendered for its content:</p>
+<table class="doc-table"><thead><tr><th>Clip type</th><th>What it stores</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Text</td><td>Reusable plain or rich text.</td><td>Replies, signatures, boilerplate.</td></tr>
+<tr><td>Code</td><td>Snippets with a language.</td><td>Language keeps the clip readable and correctly formatted.</td></tr>
+<tr><td>Link</td><td>URLs.</td><td>Dashboards, documents, repeat destinations.</td></tr>
+<tr><td>File</td><td>File content stored in the workspace.</td><td>Paste or attach repeatedly without hunting through folders.</td></tr>
+<tr><td>Image</td><td>Image content.</td><td>Logos, screenshots, diagrams you paste often.</td></tr>
+<tr><td>Template / form</td><td>Structured reusable content.</td><td>Good for repeated document skeletons.</td></tr>
+</tbody></table>
+<p>Click a chip to edit it in place — <kbd>⌘S</kbd> saves the clip being edited. Right-click a chip for copy, pin, paste-menu membership, and the rest of the clip actions. Pin frequent clips so they stay easy to reach. Mark secrets as secret: they render masked as •••••• until explicitly revealed, which makes screen sharing safer.</p>
 <p>Use ⋮ → <b>Organize</b> to enter drag mode, then reorder chips, panels, and tabs. Keep structure shallow enough that muscle memory can find the right chip quickly.</p>
 <h2 id="quick-paste">Paste from anywhere</h2>
 <ol class="doc-steps">
@@ -93,7 +102,15 @@ export const flowSections = [
 <tr><td>Pitfalls</td><td>Keep known failure modes beside the procedure that avoids them.</td></tr>
 </tbody></table>
 <h2 id="runs">Execute a run</h2>
-<p>Pick a process and choose ▶ <b>Run</b>. During the run, tick steps, add notes, verify work, and pause/resume when the work is interrupted. Every run is saved to history.</p>
+<p>Pick a process and choose ▶ <b>Run</b>. During the run you can:</p>
+<ul>
+<li>Tick steps as they complete.</li>
+<li>Add notes against steps when reality deviates from the template.</li>
+<li>Fill in the template's form fields with this run's specific values.</li>
+<li>Verify steps explicitly where verification is required.</li>
+<li>Pause and resume when the work is interrupted.</li>
+</ul>
+<p>Every run is saved to history, so the record of how a release, onboarding, or close actually went stays available afterward — including its notes.</p>
 <p><b>Stop steps</b> block progress until done. Use them for gates such as sign-off, backup confirmation, publication checks, or any point where continuing early would create risk.</p>
 <h2 id="design">Design a process that survives real use</h2>
 <ul class="check-list">

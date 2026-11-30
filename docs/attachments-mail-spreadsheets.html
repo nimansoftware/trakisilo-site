@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b0f17" />
 <title>Attachments, mail, and spreadsheets — Trakisilo Documentation</title>
-<meta name="description" content="Attach files to cards, inspect images and mail, edit spreadsheets in place with formulas and formatting, and find attachment content through global search." />
+<meta name="description" content="Attach files to cards, inspect images and mail, and use the full in-place spreadsheet editor: formulas, formatting, fill, paste special, freeze panes, and workbook tabs." />
 <link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/attachments-mail-spreadsheets.html" />
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
 <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
 <meta property="og:title" content="Attachments, mail, and spreadsheets — Trakisilo Documentation" />
-<meta property="og:description" content="Attach files to cards, inspect images and mail, edit spreadsheets in place with formulas and formatting, and find attachment content through global search." />
+<meta property="og:description" content="Attach files to cards, inspect images and mail, and use the full in-place spreadsheet editor: formulas, formatting, fill, paste special, freeze panes, and workbook tabs." />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Trakisilo" />
 <meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/attachments-mail-spreadsheets.html" />
@@ -19,7 +19,7 @@
 <link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
 <script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Attachments, mail, and spreadsheets — Trakisilo Documentation","description":"Attach files to cards, inspect images and mail, edit spreadsheets in place with formulas and formatting, and find attachment content through global search.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Attachments, mail, and spreadsheets — Trakisilo Documentation","description":"Attach files to cards, inspect images and mail, and use the full in-place spreadsheet editor: formulas, formatting, fill, paste special, freeze panes, and workbook tabs.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,7 +50,7 @@
     <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
   </div><div class="doc-side-group">
     <span>Plan and write</span>
-    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a class="on" href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a class="on" href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing: every block, format, and paste</a><a href="diagrams-math.html">Diagrams, visual canvas, and math</a>
   </div><div class="doc-side-group">
     <span>Capture and repeat</span>
     <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
@@ -62,55 +62,92 @@
     <article class="doc-article">
       <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#work">Plan and write</a><span>/</span><b>Attachments, mail, and spreadsheets</b></nav>
       <header class="doc-topic-head">
-        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">9 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">12 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
         <h1>Attachments, mail, and spreadsheets</h1>
-        <p class="lead">Attach files to cards, inspect images and mail, edit spreadsheets in place with formulas and formatting, and find attachment content through global search.</p>
+        <p class="lead">Attach files to cards, inspect images and mail, and use the full in-place spreadsheet editor: formulas, formatting, fill, paste special, freeze panes, and workbook tabs.</p>
       </header>
-      <p class="doc-intro">Card attachments are not just opaque files. Trakisilo opens images in a zoomable lightbox, mail in a dedicated mail viewer, and spreadsheets in an editable sheet viewer whose content is indexed for global search.</p>
+      <p class="doc-intro">Card attachments are not opaque files. Trakisilo opens images in a zoomable lightbox, mail in a dedicated mail viewer, and spreadsheets in a genuinely editable workbook — formulas, formatting, fill, paste special, freeze panes and all — whose content is indexed for global search.</p>
 <figure class="doc-media frame"><img src="../assets/p/sheets.webp" data-src-light="../assets/p-light/sheets.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Spreadsheet attachment open in Trakisilo with worksheet tabs, cell grid, and formula editing" /><figcaption>Spreadsheet attachments open as editable workbooks with worksheets, formulas, formatting, search, and save protection.</figcaption></figure>
 <h2 id="attach">Attach and open files</h2>
 <ol class="doc-steps">
 <li>Open a card and choose <b>Attachments</b>.</li>
-<li>Add the file. Image attachments preview and zoom inline.</li>
+<li>Add the file. Image attachments preview inline and open in a zoomable lightbox.</li>
 <li>Click a mail chip (📧) or sheet chip (📊) to open its dedicated viewer.</li>
-<li>Use the attachment's menu for file actions. Other file types download or open through the system as appropriate.</li>
+<li>Other file types stay as chips that download or open through the system.</li>
 </ol>
-<p>Mail and spreadsheet content is indexed, so global search can find a card by text inside the attachment. See <a href="navigation-search.html">Navigation, command palette, and search</a> for match navigation.</p>
+<p>Mail and spreadsheet content is indexed, so global search can find a card by text inside the attachment. See <a href="navigation-search.html">Navigation, command palette, and search</a> for match navigation. You can also attach files straight from the rich editor with the <b>File attachment</b> block, or create a blank editable workbook in place with <b>New spreadsheet</b> — see <a href="rich-editing.html">Rich editing</a>.</p>
 <h2 id="mail">Mail viewer</h2>
-<p><code>.eml</code> and <code>.msg</code> files open with headers, body, quoted replies, and files inside the mail. The viewer includes a search box that marks hits in place, which is useful for long threads or exported customer mail.</p>
-<h2 id="spreadsheet-editing">Spreadsheet viewer and editor</h2>
-<p><code>.xlsx</code>, <code>.xls</code>, and <code>.csv</code> attachments open in the sheet viewer. Sheets are editable as soon as they open: click a cell and type, then Enter, Tab, or an arrow key commits and moves. Moving past the last row or column grows the sheet. F2 or double-click edits in place, Delete clears the selection, and Save writes back to the attachment. Closing with unsaved changes asks first.</p>
-<table class="doc-table"><thead><tr><th>Capability</th><th>Documented behavior</th></tr></thead><tbody>
-<tr><td>Navigation and selection</td><td>Select cells and ranges, jump through the name box, resize or auto-fit columns, drag row heights, hide/unhide rows and columns.</td></tr>
-<tr><td>Clipboard</td><td>Cut/copy/paste ranges with <kbd>⌘X</kbd>/<kbd>⌘C</kbd>/<kbd>⌘V</kbd>; paste values only, formats only, or transposed through Paste special.</td></tr>
-<tr><td>Undo/redo</td><td><kbd>⌘Z</kbd> and <kbd>⇧⌘Z</kbd> undo and redo sheet edits.</td></tr>
-<tr><td>Rows, columns, sheets</td><td>Insert/delete cells, rows, and columns; sort with one key or a two-key custom sort; rename, move, hide, delete, or add worksheet tabs.</td></tr>
-<tr><td>Find and replace</td><td>Swap text in the current sheet or across the workbook from the cell menu.</td></tr>
-<tr><td>Freeze and highlight</td><td>Freeze first rows or columns and paint ranges from the Highlight submenu; both save into the file.</td></tr>
-<tr><td>Fill</td><td>The fill handle copies cells or extends number/date series; <kbd>⌃D</kbd>/<kbd>⌃R</kbd> fill down/right; <kbd>⌘⏎</kbd> writes a typed value into the selection.</td></tr>
-<tr><td>Quick statistics</td><td>Select numbers to see count, sum, and average in the tab bar.</td></tr>
+<p><code>.eml</code> and <code>.msg</code> files open with headers, body, quoted replies, and any files inside the mail. The viewer includes a search box that marks hits in place — useful for long threads or exported customer mail. Because mail content is indexed, global search also reaches inside it.</p>
+<h2 id="sheet-model">Spreadsheet editing model</h2>
+<p><code>.xlsx</code>, <code>.xls</code>, and <code>.csv</code> attachments open in the sheet viewer — and they are editable as soon as they open, like Excel:</p>
+<ul>
+<li>Click a cell and type; <kbd>Enter</kbd>, <kbd>Tab</kbd>, or an arrow key commits and moves. Moving past the last row or column grows the sheet.</li>
+<li><kbd>F2</kbd> or double-click edits a cell in place; <kbd>Delete</kbd> clears the selection.</li>
+<li><b>Save</b> writes the workbook back into the attachment. Closing with unsaved changes asks first instead of discarding work.</li>
+<li>Select cells, filter columns, search across sheets, and paint ranges from the cell menu's <b>Highlight</b> submenu. Highlights save into the file itself, so they survive other devices.</li>
+</ul>
+<h2 id="sheet-grid">Rows, columns, and sheets</h2>
+<table class="doc-table"><thead><tr><th>Surface</th><th>Actions</th></tr></thead><tbody>
+<tr><td>Cell right-click</td><td>Cut/Copy/Paste, insert/delete cells, sort (one key, or <b>Custom sort…</b> for two keys), merge cells, highlight, paste special, find &amp; replace.</td></tr>
+<tr><td>Row/column header right-click</td><td>Insert and delete rows or columns, sorting, hide/unhide. Drag a column header's right edge to resize; right-click for auto-fit, or double-click the resize edge.</td></tr>
+<tr><td>Row heights</td><td>Drag a row number's bottom edge to set its height; <b>Reset row height</b> in the row menu restores it.</td></tr>
+<tr><td>Worksheet tabs</td><td>Right-click a tab to rename, move, hide, or delete the sheet; the + button adds one. The file's own hidden flags stay hidden too.</td></tr>
+<tr><td>Freeze panes</td><td>Pin the first rows or columns while scrolling; freeze state saves into the file.</td></tr>
 </tbody></table>
+<h2 id="sheet-clipboard">Clipboard, fill, and quick entry</h2>
+<ul>
+<li><kbd>⌘X</kbd>/<kbd>⌘C</kbd>/<kbd>⌘V</kbd> cut, copy, and paste ranges. Internal copies keep styles and formulas.</li>
+<li><b>Paste special</b> in the cell menu pastes values only, formats only, or transposed.</li>
+<li><kbd>⌘Z</kbd>/<kbd>⇧⌘Z</kbd> undo and redo sheet edits.</li>
+<li>The fill handle — the small square on the selection's bottom-right — drags to copy cells or extend a number/date series; formula references adjust as they fill. <kbd>⌃D</kbd>/<kbd>⌃R</kbd> fill down and right.</li>
+<li><kbd>⌘⏎</kbd> writes the typed value into the whole selection at once.</li>
+<li><kbd>⌘;</kbd> stamps today's date; <kbd>⌘⇧;</kbd> stamps the current time.</li>
+<li>Select a range of numbers and the tab bar shows count, sum, and average. The tab bar also shows the selected cell's reference and full value, and the name box next to it jumps to any cell or range you type.</li>
+</ul>
 <h2 id="formulas">Formulas and recalculation</h2>
-<p>Type <code>=</code> into a cell or the formula bar for a live formula. Supported reference forms include A1 references, ranges such as A1:B2, cross-sheet references such as Sheet2!A1, arithmetic, comparisons, concatenation, and percent/exponent operators. References adjust when rows and columns move, and formulas save into the file as real formulas.</p>
-<p>The formula library includes the documented families: SUM, AVERAGE, COUNT, COUNTA, MIN, MAX, ROUND, ABS, SQRT, POWER, MOD, IF; SUMIF(S), COUNTIF(S), AVERAGEIF(S); VLOOKUP, INDEX, MATCH; text functions such as CONCAT, TEXTJOIN, LEFT, RIGHT, MID, LEN, TRIM, UPPER, LOWER, TEXT, REPLACE, SUBSTITUTE, EXACT; date functions such as TODAY, NOW, DATE, YEAR, MONTH, DAY, WEEKDAY, EDATE, DATEDIF; statistical functions; and logic/type checks such as AND, OR, NOT, XOR, IFS, IFERROR, ISBLANK, ISNUMBER, ISTEXT, ISERROR, ISNA, NA.</p>
-<div class="callout"><b>Formula editing aids.</b> While editing a formula, referenced cells and ranges light up in color. The Σ button next to the formula bar seeds <code>=SUM</code> over the column above, and <kbd>F4</kbd> cycles dollar anchors in a reference.</div>
+<p>Type <code>=</code> into a cell or the formula bar (fx) for a live formula. Results recalculate as inputs change, references adjust when rows and columns move, and formulas save into the file as real formulas — not flattened values.</p>
+<table class="doc-table"><thead><tr><th>Reference or operator</th><th>Example</th></tr></thead><tbody>
+<tr><td>Cell and range references</td><td><code>A1</code>, <code>A1:B2</code></td></tr>
+<tr><td>Cross-sheet references</td><td><code>Sheet2!A1</code></td></tr>
+<tr><td>Arithmetic and percent</td><td><code>+ − * / ^ %</code></td></tr>
+<tr><td>Comparisons and concatenation</td><td><code>= &lt; &gt;</code> …, <code>&amp;</code></td></tr>
+<tr><td>Anchors</td><td><kbd>F4</kbd> while editing cycles a reference's <code>$</code> anchors</td></tr>
+</tbody></table>
+<p>The function library is broad:</p>
+<table class="doc-table"><thead><tr><th>Family</th><th>Functions</th></tr></thead><tbody>
+<tr><td>Core math</td><td>SUM, AVERAGE, COUNT, COUNTA, MIN, MAX, ROUND, ABS, SQRT, POWER, MOD, IF</td></tr>
+<tr><td>Conditional aggregation</td><td>SUMIF, SUMIFS, COUNTIF, COUNTIFS, AVERAGEIF, AVERAGEIFS — with text, wildcard, and <code>&lt; &gt;</code> criteria</td></tr>
+<tr><td>Lookups</td><td>VLOOKUP, INDEX, MATCH</td></tr>
+<tr><td>Text</td><td>CONCAT, TEXTJOIN, LEFT, RIGHT, MID, LEN, TRIM, UPPER, LOWER, TEXT, REPLACE, SUBSTITUTE, EXACT</td></tr>
+<tr><td>Dates</td><td>TODAY, NOW, DATE, YEAR, MONTH, DAY, WEEKDAY, EDATE, DATEDIF</td></tr>
+<tr><td>Statistics</td><td>MEDIAN, MODE, STDEV, VAR, LARGE, SMALL, RANK, ROUNDUP, ROUNDDOWN, COUNTBLANK</td></tr>
+<tr><td>Logic and type checks</td><td>AND, OR, NOT, XOR, IFS, IFERROR, ISBLANK, ISNUMBER, ISTEXT, ISERROR, ISNA, NA</td></tr>
+</tbody></table>
+<div class="callout"><b>Formula editing aids.</b> While you edit a formula, the cells and ranges it references light up in color. The Σ button next to the formula bar seeds <code>=SUM</code> over the column above, and <kbd>F4</kbd> cycles dollar anchors in a reference.</div>
 <h2 id="formatting">Formatting and typed values</h2>
-<p>The style bar appears while editing and supports bold, italic, underline, strikethrough, alignment, wrap, border presets, text color, fill color, and a format painter. Existing formatting in opened files is preserved on save.</p>
-<p>The Format submenu applies real number formats — number, integer, currency, percent, date, text — and Custom format accepts an Excel format code. Typed values keep their type through save; dates typed as YYYY-MM-DD become real dates. <kbd>⌘;</kbd> stamps today's date and <kbd>⌘⇧;</kbd> stamps the current time.</p>
+<p>The style bar appears while editing and applies real spreadsheet formatting — everything renders from, and saves into, the file's own styles, and existing formatting in opened files is preserved on save:</p>
+<ul>
+<li>Bold, italic, underline, and strikethrough — <kbd>⌘B</kbd>/<kbd>⌘I</kbd>/<kbd>⌘U</kbd> work too.</li>
+<li>Left, center, and right alignment, plus text wrap.</li>
+<li>Border presets, text color, and fill color.</li>
+<li>A format painter that copies a cell's whole look onto others.</li>
+</ul>
+<p>The <b>Format</b> submenu applies real number formats — number, integer, currency, percent, date, text — and <b>Custom format</b> accepts any Excel format code. The style bar's %, comma, and decimal buttons apply quick number formats. Typed values keep their type through save, and dates typed as <code>YYYY-MM-DD</code> become real dates. <b>Find &amp; replace…</b> in the cell menu swaps text in the current sheet or across the whole workbook.</p>
 <h2 id="safety">Safety behavior</h2>
 <ul class="check-list">
 <li>Unsaved spreadsheet changes trigger a close confirmation rather than being silently discarded.</li>
 <li>Save writes back to the attachment copy in Trakisilo; export the file if another person or tool needs a separate copy.</li>
-<li>Renaming the file in the viewer title updates every chip pointing at that file.</li>
+<li>The file name in the viewer title is editable — renaming updates every chip that points at the file.</li>
 <li>Use global search to find mail or sheet content without remembering which card held the attachment.</li>
+<li>If a workbook uses structures outside the documented editing behavior, keep the original file as the authoritative copy and use Trakisilo for working convenience.</li>
 </ul>
-      <section class="doc-related"><h2>Related guides</h2><div><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="rich-editing.html"><b>Rich editing, diagrams, tables, and smart paste</b><span>Use the shared block editor: slash-menu blocks, inline formatting, toggles, tables, visual and mermaid diagrams, math, mentions, date tokens, turn-into actions, and smart paste.</span></a><a href="navigation-search.html"><b>Navigation, command palette, and search</b><span>Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation.</span></a></div></section>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="rich-editing.html"><b>Rich editing: every block, format, and paste</b><span>The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste.</span></a><a href="navigation-search.html"><b>Navigation, command palette, and search</b><span>Move between views, use the board rail and card details, jump anywhere with the command palette, and search the whole workspace with match navigation.</span></a></div></section>
       <nav class="doc-prevnext" aria-label="More guides in this section">
         <a href="kanban-boards-cards.html">← Kanban boards and cards</a>
         <a href="board-documents.html">Board documents and knowledge feeds →</a>
       </nav>
     </article>
-    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#attach">Attach and open files</a><a href="#mail">Mail viewer</a><a href="#spreadsheet-editing">Spreadsheet viewer and editor</a><a href="#formulas">Formulas and recalculation</a><a href="#formatting">Formatting and typed values</a><a href="#safety">Safety behavior</a></aside>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#attach">Attach and open files</a><a href="#mail">Mail viewer</a><a href="#sheet-model">Spreadsheet editing model</a><a href="#sheet-grid">Rows, columns, and sheets</a><a href="#sheet-clipboard">Clipboard, fill, and quick entry</a><a href="#formulas">Formulas and recalculation</a><a href="#formatting">Formatting and typed values</a><a href="#safety">Safety behavior</a></aside>
   </div>
 </main>
 <div class="wrap"><footer>

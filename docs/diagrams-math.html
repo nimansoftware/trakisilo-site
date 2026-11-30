@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Diagrams, visual canvas, and math — Trakisilo Documentation</title>
+<meta name="description" content="The complete visual diagram editor — templates, shapes, connectors, styling, layout, keyboard sheet — plus mermaid, AsciiMath, inline math, and paste-to-diagram." />
+<link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/diagrams-math.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Diagrams, visual canvas, and math — Trakisilo Documentation" />
+<meta property="og:description" content="The complete visual diagram editor — templates, shapes, connectors, styling, layout, keyboard sheet — plus mermaid, AsciiMath, inline math, and paste-to-diagram." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/diagrams-math.html" />
+<meta property="og:image" content="https://nkunal1992.github.io/Trakisilo-site/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Diagrams, visual canvas, and math — Trakisilo Documentation","description":"The complete visual diagram editor — templates, shapes, connectors, styling, layout, keyboard sheet — plus mermaid, AsciiMath, inline math, and paste-to-diagram.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing: every block, format, and paste</a><a class="on" href="diagrams-math.html">Diagrams, visual canvas, and math</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#work">Plan and write</a><span>/</span><b>Diagrams, visual canvas, and math</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">11 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Diagrams, visual canvas, and math</h1>
+        <p class="lead">The complete visual diagram editor — templates, shapes, connectors, styling, layout, keyboard sheet — plus mermaid, AsciiMath, inline math, and paste-to-diagram.</p>
+      </header>
+      <p class="doc-intro">Trakisilo has three diagram and formula systems that all render live inside the shared editor: the drag-and-drop <b>visual canvas</b>, text-driven <b>mermaid</b> diagrams, and <b>AsciiMath</b> formulas — block-level or inline inside sentences. All of them render with the app theme, and right-click → Copy image copies a PNG of any rendered diagram.</p>
+<h2 id="visual">Visual diagram editor</h2>
+<p><code>/visual</code> inserts a canvas diagram and opens the editor directly. The canvas is a real node-and-edge editor: boxes, arrows, containers, labels, auto-layout, and per-object styling — no source text required.</p>
+<h3 id="visual-start">Starting: templates or blank</h3>
+<p>The template picker offers <b>Hub and spoke</b>, <b>Flowchart</b>, <b>Org chart</b>, <b>Network topology</b>, <b>Multi-step process</b>, and <b>Sequence</b> — each seeds a working diagram you can reshape. Starting blank drops a starter box already in typing mode, and <kbd>Tab</kbd> adds the next connected box, so a quick flow can be typed without touching the mouse.</p>
+<h3 id="visual-shapes">Adding shapes</h3>
+<p>Three ways to add a shape:</p>
+<ol class="doc-steps">
+<li>Click a palette shape — it lands connected beside the current selection.</li>
+<li>Drag a palette shape onto the canvas where you want it.</li>
+<li>Double-click empty canvas for a box.</li>
+</ol>
+<p>The palette carries eight shapes: <b>Rounded</b>, <b>Rectangle</b>, <b>Ellipse</b>, <b>Diamond</b>, <b>Database</b> (cylinder), <b>Step</b>, <b>Container</b> (a dashed grouping box), and plain <b>Text</b>. Type directly into a selected box — Enter adds a new line inside it, and <kbd>⌘⏎</kbd> or clicking away commits.</p>
+<h3 id="visual-connect">Connecting boxes</h3>
+<p>Hover a box and its + dots appear with a ghost preview. Click a dot to spawn a connected copy of the box, or drag the dot onto another box to draw an arrow — dropping on empty canvas opens a shape picker for the new endpoint.</p>
+<p>The palette's <b>Arrow</b> button opens a flyout of connector presets. Pick one, then drag between boxes:</p>
+<table class="doc-table"><thead><tr><th>Preset</th><th>Style</th></tr></thead><tbody>
+<tr><td>Arrow</td><td>Elbow connector, arrowhead at the end.</td></tr>
+<tr><td>Both ends</td><td>Elbow connector, arrowheads at both ends.</td></tr>
+<tr><td>Line</td><td>Elbow connector, no heads.</td></tr>
+<tr><td>Straight</td><td>Straight connector, arrowhead at the end.</td></tr>
+<tr><td>Curved</td><td>Curved connector, arrowhead at the end.</td></tr>
+</tbody></table>
+<p>Edges stay editable after drawing: grab a line anywhere and pull to bend it, drag an endpoint dot onto any box to reconnect it, double-click the line to label it, or insert a box mid-arrow to split a long edge into a step.</p>
+<h3 id="visual-style">Styling shapes and connectors</h3>
+<p>Selecting a line gives a floating bar with connector-type buttons (straight, elbow, curved), head presets (none, end, start, both), color, and line style; its ⋯ row adds per-end head shapes, thickness, and dotted lines.</p>
+<p>The compact style bar anchors beside a selected shape with shape, fill, and text controls; its ⋯ popover covers opacity, border, and alignment. Colors come from the diagram palette — blue, green, amber, red, purple, teal, neutral — so diagrams always render correctly in both app themes.</p>
+<p><b>Layout and direction</b> controls auto-arrange the graph when manual placement has done its job. Rendered diagrams appear inline in the document with the app theme — there is no separate export step.</p>
+<h3 id="visual-keys">Canvas keyboard sheet</h3>
+<p>Press <kbd>?</kbd> inside the editor for this sheet:</p>
+<table class="doc-table shortcut-table"><thead><tr><th>Keys</th><th>Action</th></tr></thead><tbody>
+<tr><td>Type</td><td>Edit the selected box.</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>Add the next connected box.</td></tr>
+<tr><td><kbd>Enter</kbd> / <kbd>⌘⏎</kbd></td><td>Edit label / commit editing.</td></tr>
+<tr><td><kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd></td><td>Undo / redo.</td></tr>
+<tr><td><kbd>⌘C</kbd> <kbd>⌘V</kbd> <kbd>⌘X</kbd> <kbd>⌘D</kbd></td><td>Copy, paste, cut, duplicate.</td></tr>
+<tr><td><kbd>⌘A</kbd> / <kbd>⌫</kbd></td><td>Select all / delete selection.</td></tr>
+<tr><td>Arrows</td><td>Nudge 1px — hold <kbd>⇧</kbd> for 10px.</td></tr>
+<tr><td><kbd>⌥</kbd>drag</td><td>Duplicate-drag a copy.</td></tr>
+<tr><td><kbd>⇧</kbd>drag</td><td>Marquee-select multiple objects.</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Back / close the editor.</td></tr>
+</tbody></table>
+<h2 id="mermaid">Mermaid diagrams</h2>
+<p><code>/diagram</code> inserts a mermaid block and shows a picker of diagram types — flowchart, sequence, gantt, mindmap, pie, ER, state, journey, timeline — each seeding working syntax you can edit rather than a blank box. The diagram renders live as you type, and the language picker on a code block can turn existing mermaid source into a rendered diagram too.</p>
+<p>The <b>?</b> chip on the block opens a tabbed syntax-hints popup covering the template groups; click any snippet to insert it at the caret. Mermaid only loads when a diagram actually exists, so documents without diagrams pay nothing for it.</p>
+<div class="callout"><b>Paste-to-diagram.</b> Pasting mermaid source offers <b>Insert as diagram?</b> — one click renders it. Pasted ASCII sequence diagrams also render as mermaid automatically; ASCII graph art becomes an editable visual diagram instead. See <a href="rich-editing.html#smart-paste">smart paste</a>.</div>
+<h2 id="asciimath">AsciiMath formulas</h2>
+<p><code>/asciimath</code> inserts a display-formula block with a starter picker — quadratic, sum, integral, limit, derivative, matrix, piecewise — each seeding working syntax. The same <b>?</b> chip opens the syntax cheatsheet, grouped into tabs covering sub/superscripts, fractions and roots, relations, Greek letters, operators, and brackets; click a snippet to insert it at the caret.</p>
+<h2 id="inline-math">Inline math</h2>
+<p>For a formula inside a sentence, a list item, or a table cell, use an inline math chip: type <code>$x^2$</code> directly, use <code>/math</code>, or select text and click the √x button. Inline chips flow with the text instead of breaking the paragraph.</p>
+<h2 id="where">Where diagrams can live</h2>
+<ul class="check-list">
+<li>Diagrams drop inside bullet items, numbered items, and table cells — they land under the item's or cell's text, never replacing it.</li>
+<li>Visual diagrams from pasted ASCII art remain fully editable in the canvas editor.</li>
+<li>Exported standalone HTML keeps diagrams, math, and images intact — no app needed to view them.</li>
+<li>Right-click any rendered canvas or mermaid diagram → <b>Copy image</b> for a PNG you can paste anywhere.</li>
+</ul>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="rich-editing.html"><b>Rich editing: every block, format, and paste</b><span>The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste.</span></a><a href="board-documents.html"><b>Board documents and knowledge feeds</b><span>Keep a board brief, write long-form documents with typed entries and comments, organize tabs, filter feeds, preserve drafts, and export or archive knowledge.</span></a><a href="shortcuts-power-users.html"><b>Keyboard shortcuts and power-user workflows</b><span>The complete shortcut reference: global, editor, board, calendar, spreadsheet, and canvas-diagram keys — plus the mouse and paste power moves.</span></a></div></section>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <a href="rich-editing.html">← Rich editing: every block, format, and paste</a>
+        <span></span>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#visual">Visual diagram editor</a><a href="#mermaid">Mermaid diagrams</a><a href="#asciimath">AsciiMath formulas</a><a href="#inline-math">Inline math</a><a href="#where">Where diagrams can live</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261129-1" defer></script>
+</body>
+</html>

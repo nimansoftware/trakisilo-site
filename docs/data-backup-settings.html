@@ -50,7 +50,7 @@
     <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
   </div><div class="doc-side-group">
     <span>Plan and write</span>
-    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing: every block, format, and paste</a><a href="diagrams-math.html">Diagrams, visual canvas, and math</a>
   </div><div class="doc-side-group">
     <span>Capture and repeat</span>
     <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
@@ -81,9 +81,9 @@
 <li>Use <b>Choose folder…</b> to pick where backups live; <b>Open</b> reveals that folder.</li>
 <li>Use <b>Back up now</b> for an immediate snapshot before risky changes or updates.</li>
 </ol>
-<p>Automatic snapshots include the database and attachments. The retention policy keeps the last 5 snapshots plus the 15th, 30th, and end-of-month checkpoints, balancing recent recovery with longer-range recovery points.</p>
+<p>Automatic daily snapshots include the database and the attachments folder. The retention policy keeps the last 5 snapshots plus the 15th, 30th, and end-of-month checkpoints, balancing recent recovery with longer-range recovery points.</p>
 <h2 id="restore">Restore a snapshot</h2>
-<p>Settings → Data → <b>Saved backups</b> lists snapshots with Restore actions. Restoring replaces the workspace, but Trakisilo first creates an automatic backup of the current state so the restore itself is not a one-way mistake.</p>
+<p>Settings → Data → <b>Saved backups</b> lists each snapshot with a Restore action. Restoring replaces the workspace, but Trakisilo first creates an automatic backup of the current state, so the restore itself is not a one-way mistake.</p>
 <ol class="doc-steps">
 <li>Open Settings → Data → Saved backups.</li>
 <li>Choose the snapshot whose date predates the loss or corruption.</li>
@@ -91,13 +91,14 @@
 <li>The app relaunches after a successful restore; inspect the workspace before continuing important work.</li>
 </ol>
 <h2 id="export-import">Manual export and import</h2>
-<p>Use <b>Export a copy</b> for an ad-hoc backup to any location, such as an external drive or a folder included in a system backup. <b>Import backup</b> restores such a copy. This is the correct tool when you intentionally move a workspace between machines; it is not continuous sync.</p>
+<p>Use <b>Export a copy</b> for an ad-hoc backup to any location — an external drive or a folder included in a system backup. <b>Import backup</b> restores such a copy. This is the correct tool when you intentionally move a workspace between machines; it is not continuous sync.</p>
 <h2 id="recently-deleted">Recently deleted</h2>
-<p>Deleted cards and clips remain in Settings → Recently deleted for 30 days. Restore returns them in full, including subtasks, comments, and attachments where applicable. The delete-forever action purges them early.</p>
+<p>Deleted cards and clips sit in Settings → Recently deleted for 30 days. ↩ restores them in full — subtasks, comments, and attachments included where applicable. 🗑 deletes forever, purging them early.</p>
 <h2 id="demo">Demo sandbox</h2>
-<p>Settings → Guide → <b>Run the demo</b> opens a throwaway workspace where Trakisilo drives itself through boards, documents, clips, chronicles, time, and processes. Pick a pace — 🐢 Relaxed, 🚶 Normal, or ⚡ Fast — use ←/→ to step manually, Space to pause, and the pill to exit. Demo changes do not touch real data.</p>
+<p>Settings → Guide → <b>Run the demo</b> opens a throwaway workspace where Trakisilo drives itself through boards, documents, clips, chronicles, time, and processes. Pick a pace — 🐢 Relaxed, 🚶 Normal, or ⚡ Fast — use ←/→ to step manually, Space to pause, and exit through the pill. Demo changes never touch real data, so it is the safe way to explore or show the app to someone else.</p>
 <h2 id="appearance">Appearance and shortcuts</h2>
-<p>Settings → Appearance controls theme (system, dark, or light), accent hue, background preset, ambience (Rich or Calm), contrast, and text size. The quick-paste shortcut lives in Settings → General and can be changed when it conflicts with another app.</p>
+<p>Settings → Appearance controls theme (system, dark, or light), accent hue, background preset, ambience (Rich or Calm), contrast, and text size — or jump straight to the theme commands through <kbd>⌘K</kbd>. Card details can dock on the right or open centered as a dialog; that preference lives here too.</p>
+<p>The quick-paste shortcut lives in Settings → General and can be changed when it conflicts with another app. The in-app ? panel — press <kbd>?</kbd> — is the same feature guide this documentation is built from, always available offline inside the app.</p>
 <ul class="check-list">
 <li>Configure automatic backups before importing or creating important data.</li>
 <li>Use manual export before migrations, operating-system reinstalls, or machine replacement.</li>

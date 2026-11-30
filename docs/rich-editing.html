@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b0f17" />
-<title>Rich editing, diagrams, tables, and smart paste — Trakisilo Documentation</title>
-<meta name="description" content="Use the shared block editor: slash-menu blocks, inline formatting, toggles, tables, visual and mermaid diagrams, math, mentions, date tokens, turn-into actions, and smart paste." />
+<title>Rich editing: every block, format, and paste — Trakisilo Documentation</title>
+<meta name="description" content="The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste." />
 <link rel="canonical" href="https://nkunal1992.github.io/Trakisilo-site/docs/rich-editing.html" />
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
 <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-<meta property="og:title" content="Rich editing, diagrams, tables, and smart paste — Trakisilo Documentation" />
-<meta property="og:description" content="Use the shared block editor: slash-menu blocks, inline formatting, toggles, tables, visual and mermaid diagrams, math, mentions, date tokens, turn-into actions, and smart paste." />
+<meta property="og:title" content="Rich editing: every block, format, and paste — Trakisilo Documentation" />
+<meta property="og:description" content="The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste." />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Trakisilo" />
 <meta property="og:url" content="https://nkunal1992.github.io/Trakisilo-site/docs/rich-editing.html" />
@@ -19,7 +19,7 @@
 <link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="../assets/site.css?v=20261129-1" />
 <script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Rich editing, diagrams, tables, and smart paste — Trakisilo Documentation","description":"Use the shared block editor: slash-menu blocks, inline formatting, toggles, tables, visual and mermaid diagrams, math, mentions, date tokens, turn-into actions, and smart paste.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Rich editing: every block, format, and paste — Trakisilo Documentation","description":"The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,7 +50,7 @@
     <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
   </div><div class="doc-side-group">
     <span>Plan and write</span>
-    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a class="on" href="rich-editing.html">Rich editing, diagrams, tables, and smart paste</a>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a class="on" href="rich-editing.html">Rich editing: every block, format, and paste</a><a href="diagrams-math.html">Diagrams, visual canvas, and math</a>
   </div><div class="doc-side-group">
     <span>Capture and repeat</span>
     <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
@@ -60,57 +60,101 @@
   </div>
     </aside>
     <article class="doc-article">
-      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#work">Plan and write</a><span>/</span><b>Rich editing, diagrams, tables, and smart paste</b></nav>
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#work">Plan and write</a><span>/</span><b>Rich editing: every block, format, and paste</b></nav>
       <header class="doc-topic-head">
-        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">9 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
-        <h1>Rich editing, diagrams, tables, and smart paste</h1>
-        <p class="lead">Use the shared block editor: slash-menu blocks, inline formatting, toggles, tables, visual and mermaid diagrams, math, mentions, date tokens, turn-into actions, and smart paste.</p>
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">13 min read</span><span class="doc-version">Applies to Trakisilo 2.1.17</span></div>
+        <h1>Rich editing: every block, format, and paste</h1>
+        <p class="lead">The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste.</p>
       </header>
-      <p class="doc-intro">Card descriptions, comments, board documents, and chronicle entries share the same rich editor. Type <code>/</code> for blocks, select blocks to transform them, or paste structured content and let the editor recognize it.</p>
+      <p class="doc-intro">Card descriptions, comments, board documents, and chronicle entries share one rich editor. This page is the complete reference: every block in the slash menu, every inline format, every transformation, and every paste behavior. Diagrams and math are deep enough to have their own topic — see <a href="diagrams-math.html">Diagrams, visual canvas, and math</a>.</p>
 <figure class="doc-media frame"><img src="../assets/p/editor.webp" data-src-light="../assets/p-light/editor.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trakisilo rich editor with formatted content, diagrams, table, and block controls" /><figcaption>The same editor powers card descriptions, comments, board documents, and chronicle entries.</figcaption></figure>
-<h2 id="blocks">Insert blocks</h2>
-<p>Type <code>/</code> at the start of a line or after a space mid-sentence, or click ＋ in the toolbar. The block menu includes Callout, Toggle, Contents, Divider with label, Status pill, Key-value block, Timeline, Diagram, Visual diagram, Inline math, AsciiMath formula, File attachment, New spreadsheet, Bullet list, Numbered list, Checklist, Code block, Quote, Table, and Divider.</p>
-<ol class="doc-steps">
-<li>Click into any entry, description, or comment composer.</li>
-<li>Type <code>/</code> and filter the block list, or use the ＋ button.</li>
-<li>Fill the block. <kbd>⌘⏎</kbd> saves the whole entry or comment.</li>
-</ol>
-<div class="callout"><b>Useful conversion behavior.</b> The slash menu converts the line you are on. Type a title first, then insert a toggle, and the line becomes the toggle title. The ＋ menu and block shortcuts also work on selected text.</div>
-<h2 id="formatting">Inline formatting and dates</h2>
-<p>The composer toolbar is intentionally limited to inline formatting: bold, italic, strikethrough, highlight, text color, font, alignment, links, and date tokens. Structural blocks live in the slash menu or Turn into menu. Highlight is the ▨ button or <kbd>⌘⇧H</kbd>.</p>
-<p>Typed dates expand on the next space. Forms such as 15/11/26, 15-11-2026, 15 nov 26, 15nov2026, nov 15, and 2026-11-15 become a date chip; click the chip to pick another day. <code>@today</code>, <code>@tomorrow</code>, <code>@+3d</code>, and <code>@date</code> insert relative dates, and <kbd>⌘⇧D</kbd> inserts today's date.</p>
-<h2 id="turn-into">Turn content into another block</h2>
-<p>Select text and use the floating toolbar's <b>Text ⌄</b> menu, or hover a block's left edge → ⋮⋮ → Turn into. You can turn content into a heading, quote, code block, checklist, callout, toggle, or table.</p>
-<table class="doc-table"><thead><tr><th>Action</th><th>Behavior</th></tr></thead><tbody>
-<tr><td>Toggle</td><td>Wraps the whole selection into one collapsible section.</td></tr>
-<tr><td>Toggle each line</td><td>Makes every selected line its own row; nested and indented lines become subtoggles.</td></tr>
-<tr><td>Table</td><td>Reads tab- or space-aligned lines into a real grid; double tabs become empty cells. Other selections become a blank 3×3 table.</td></tr>
+<h2 id="insert">Inserting blocks</h2>
+<p>Type <code>/</code> at the start of a line or after a space mid-sentence — or click ＋ in the toolbar — then filter by typing. Arrow keys move through the menu, Enter inserts, and the menu matches block names and keywords (for example <code>/todo</code> finds Checklist, <code>/hr</code> finds Divider). The menu intentionally does not trigger mid-word, so paths like <code>foo/bar</code> are safe.</p>
+<div class="callout"><b>Notion-style line conversion.</b> The slash menu converts the line you are on: type a title first, then <code>/toggle</code>, and the line becomes the toggle's title rather than being pushed down. The ＋ menu and the block keyboard shortcuts also work on a selection — the picked block keeps your text. When a diagram or formula is inserted mid-sentence, in a list item, or in a table cell, it lands just after the text inside the same container instead of swallowing it.</div>
+<h2 id="block-catalog">The complete block catalog</h2>
+<table class="doc-table"><thead><tr><th>Block</th><th>What it gives you</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Callout</td><td>A colored Note · Tip · Warning · Risk panel.</td><td>Click the kind badge to switch between the four kinds after inserting.</td></tr>
+<tr><td>Toggle</td><td>A collapsible section that nests.</td><td>Drives like an outliner — see below.</td></tr>
+<tr><td>Contents</td><td>A table of contents generated from the document's headings.</td><td>Stays in sync as headings change.</td></tr>
+<tr><td>Divider with label</td><td>A section boundary rule that carries a name.</td><td>Use for titled parts inside long entries.</td></tr>
+<tr><td>Status pill</td><td>An inline status badge with a label and color.</td><td>Flows inside a sentence; edit label and color on the pill.</td></tr>
+<tr><td>Key-value block</td><td>A metadata table of labels and values.</td><td>Good for spec sheets, owners, versions, links.</td></tr>
+<tr><td>Timeline</td><td>A milestone list with dates.</td><td>Add items for roadmap-style sequences.</td></tr>
+<tr><td>Diagram</td><td>A mermaid diagram with a starter-syntax picker.</td><td>See <a href="diagrams-math.html">Diagrams, visual canvas, and math</a>.</td></tr>
+<tr><td>Visual diagram</td><td>A drag-and-drop canvas diagram.</td><td>Opens the canvas editor directly — same topic.</td></tr>
+<tr><td>Inline math</td><td>A formula chip inside a sentence, list item, or table cell.</td><td>Or type <code>$x^2$</code> directly.</td></tr>
+<tr><td>AsciiMath formula</td><td>A display formula block with a starter-formula picker.</td><td>Syntax hints built in — same topic.</td></tr>
+<tr><td>File attachment</td><td>Attach a PDF, CSV, code file, or anything else inline.</td><td>Mail files become mail chips; spreadsheets become editable sheet chips.</td></tr>
+<tr><td>New spreadsheet</td><td>A blank .xlsx created in place, editable in-app.</td><td>You name it up front; rename later from the viewer title.</td></tr>
+<tr><td>Bullet list</td><td><code>-</code> per line.</td><td><kbd>⌘⇧8</kbd> also toggles it.</td></tr>
+<tr><td>Numbered list</td><td>1. 2. 3.</td><td><kbd>⌘⇧9</kbd> also toggles it.</td></tr>
+<tr><td>Checklist</td><td>A task list with checkboxes.</td><td>Good for acceptance criteria inside any entry.</td></tr>
+<tr><td>Code block</td><td>Syntax-highlighted code with a language picker.</td><td><kbd>⌘⌥C</kbd> converts a block to code.</td></tr>
+<tr><td>Quote</td><td>A two-tone quote block.</td><td><kbd>⌘⇧B</kbd> converts a block to a quote.</td></tr>
+<tr><td>Table</td><td>A 3×3 table with a header row.</td><td>The caret inside a table reveals a second toolbar row — see tables below.</td></tr>
+<tr><td>Divider</td><td>A plain horizontal rule.</td><td>Use Divider with label for named sections.</td></tr>
 </tbody></table>
-<p>With the caret inside a table, the toolbar gains a second row for adding/removing rows and columns, merging and splitting cells, toggling headers, and deleting the table.</p>
 <h2 id="outliner">Toggles and outliner writing</h2>
-<p>Toggles are collapsible rows that nest. Enter creates a sibling row, Tab indents under the row above, and Shift-Tab or Backspace lifts the row back out. This makes toggles useful as a lightweight outliner inside a document or card.</p>
-<h2 id="diagrams">Code, diagrams, and math</h2>
-<p>Code blocks include syntax highlighting and a language picker. Mermaid diagrams and AsciiMath formulas render live. Inline math chips flow inside sentences, list items, and table cells.</p>
-<p><code>/visual</code> opens the drag-and-drop canvas editor. Start from a template — hub-and-spoke, flowchart, org chart, network topology, multi-step process, sequence — or blank. Click a palette shape to place it beside the selection, drag it onto the canvas, or double-click empty canvas for a box. Type directly into a selected box, use connector presets from the Arrow flyout, drag endpoints to reconnect, double-click a line to label it, and use the floating bars for shape, connector, color, opacity, border, alignment, thickness, and line style. Layout and direction controls auto-arrange the graph; press <kbd>?</kbd> in the editor for its shortcut sheet.</p>
-<p><code>/diagram</code> inserts mermaid with starter syntax for diagram types such as flowchart, sequence, and containers. <code>/asciimath</code> seeds starter formulas. The ? chip on a block opens syntax hints; click a hint to insert it at the caret. For inline math, type forms such as <code>$x^2$</code>, use <code>/math</code>, or select text and click √x.</p>
-<h2 id="mentions">Mentions and live references</h2>
-<p>Type <code>@</code> in a composer and pick a card. The mention becomes a chip with a live status dot, and clicking the chip opens the referenced work item. This keeps prose and execution state connected.</p>
-<h2 id="smart-paste">Smart paste</h2>
-<p>The editor recognizes pasted tables, mermaid source, ASCII flow diagrams, preformatted text, literal HTML markup, and Markdown source. When detection is uncertain or multiple representations are useful, a small dialog asks how to insert the content.</p>
-<ul class="check-list">
-<li>ASCII chains, sequence diagrams, box chains, and tree/bus/ring/star layouts can become real diagrams.</li>
-<li>Pasted HTML is sanitized — scripts, embeds, and remote content are stripped — then converted to editable native content, an HTML code block, or plain text.</li>
-<li>Markdown headings, lists, bold/italic, code, quotes, tables, and links render automatically; Shift+paste keeps literal text.</li>
-<li>Pasting diagram source offers <b>Insert as diagram?</b> so source does not need to remain a code block.</li>
+<p>Toggles are collapsible rows that nest, which makes them a lightweight outliner inside any document or card:</p>
+<table class="doc-table shortcut-table"><thead><tr><th>Key</th><th>Outliner behavior</th></tr></thead><tbody>
+<tr><td><kbd>Enter</kbd></td><td>New sibling row.</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>Indent under the row above — or sink a plain line under the toggle above it.</td></tr>
+<tr><td><kbd>⇧Tab</kbd> / <kbd>Backspace</kbd></td><td>Lift the row back out a level.</td></tr>
+</tbody></table>
+<h2 id="formatting">Inline formatting</h2>
+<p>The composer toolbar intentionally keeps inline formatting only — structural blocks live in the / menu or Turn into. Available inline formatting:</p>
+<ul>
+<li><b>Bold</b>, <i>italic</i>, and <s>strikethrough</s>.</li>
+<li>==Highlight== — the ▨ button or <kbd>⌘⇧H</kbd>.</li>
+<li>Text color and font choice.</li>
+<li>Alignment for the block.</li>
+<li>Links on selected text.</li>
+<li>Date tokens — below.</li>
 </ul>
-<div class="callout warning"><b>Large feature surface.</b> The complete block and shortcut list is also available in the in-app ? guide and the site's <a href="../guide.html">one-page guide</a>. Use this topic for workflow orientation, then keep <a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a> nearby.</div>
-      <section class="doc-related"><h2>Related guides</h2><div><a href="board-documents.html"><b>Board documents and knowledge feeds</b><span>Keep a board brief, write long-form documents with typed entries and comments, organize tabs, filter feeds, preserve drafts, and export or archive knowledge.</span></a><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="chronicle-journals.html"><b>Chronicle journals and sections</b><span>Keep append-only dated logs for releases, decisions, risks, incidents, and project memory; organize sections, comment on entries, filter feeds, and export the record.</span></a><a href="shortcuts-power-users.html"><b>Keyboard shortcuts and power-user workflows</b><span>Learn the global shortcuts, editor shortcuts, keyboard navigation, context-menu keys, and low-friction workflows that make Trakisilo fast.</span></a></div></section>
+<h2 id="dates">Date tokens</h2>
+<p>Type a date and it expands into a chip on the next space. All of these become the same chip — for example <b>Nov 15, 2026</b>:</p>
+<ul>
+<li><code>15/11/26</code> and <code>15-11-2026</code></li>
+<li><code>15 nov 26</code> and <code>15nov2026</code></li>
+<li><code>nov 15</code> and <code>2026-11-15</code></li>
+</ul>
+<p>Click the chip to re-pick the day. Relative forms work too: <code>@today</code>, <code>@tomorrow</code>, <code>@+3d</code>, and <code>@date</code> insert dates; <kbd>⌘⇧D</kbd> inserts today's date outright. Remember that date hashtags in card titles — <code>#fri</code>, <code>#2026-12-05</code> — set the card's due date instead of becoming text.</p>
+<h2 id="mentions">Mentions and live references</h2>
+<p>Type <code>@</code> in any composer and pick a card from the search. The mention becomes a chip with a live status dot that reflects the card's current state, and clicking the chip opens the referenced work item. Prose and execution state stay connected — a decision document can point at the exact cards it affects.</p>
+<h2 id="turn-into">Turn into — every transformation</h2>
+<p>Select text and use the floating toolbar's <b>Text ⌄</b> menu, or hover a block's left edge → ⋮⋮ → <b>Turn into</b>. The full target list:</p>
+<table class="doc-table"><thead><tr><th>Target</th><th>Behavior</th></tr></thead><tbody>
+<tr><td>Paragraph</td><td>Back to plain text — also <kbd>⌘⌥0</kbd>.</td></tr>
+<tr><td>Heading 1–3</td><td>Section headings — also <kbd>⌘⌥1</kbd>–<kbd>⌘⌥3</kbd>. Headings feed the Contents block.</td></tr>
+<tr><td>Bullet list / Numbered list</td><td>Each selected line becomes an item — also <kbd>⌘⇧8</kbd> / <kbd>⌘⇧9</kbd>.</td></tr>
+<tr><td>Checklist</td><td>Each line becomes a checkbox item.</td></tr>
+<tr><td>Quote</td><td>Two-tone quote block — also <kbd>⌘⇧B</kbd>.</td></tr>
+<tr><td>Code block</td><td>Monospace with a language picker — also <kbd>⌘⌥C</kbd>.</td></tr>
+<tr><td>Table</td><td>Reads tab- or space-aligned lines into a real grid — double tabs become empty cells. Anything else gives a blank 3×3.</td></tr>
+<tr><td>Callout</td><td>Wraps the selection into a Note panel — also <kbd>⌘⌥O</kbd>; switch kinds afterwards.</td></tr>
+<tr><td>Toggle</td><td>Wraps the whole selection into one collapsible section — also <kbd>⌘⌥T</kbd>.</td></tr>
+<tr><td>Toggle each line</td><td>Every line becomes its own collapsible row — also <kbd>⌘⌥⇧T</kbd>. Nested lists and indented lines become subtoggles.</td></tr>
+</tbody></table>
+<h2 id="tables">Editing tables</h2>
+<p>With the caret inside any table, the toolbar grows a second row of table controls: add or remove rows and columns, merge cells, split merged cells, toggle the header row, or delete the table. Table cells hold rich content — including diagrams and inline math, which land under the cell's text rather than replacing it.</p>
+<h2 id="smart-paste">Smart paste — every recognized content type</h2>
+<p>The editor inspects what you paste. When detection is uncertain or several representations are useful, a small dialog asks how to insert the content.</p>
+<table class="doc-table"><thead><tr><th>Pasted content</th><th>What happens</th></tr></thead><tbody>
+<tr><td>Tables</td><td>Recognized as tabular data and inserted as a real editable table.</td></tr>
+<tr><td>Mermaid source</td><td>Offers <b>Insert as diagram?</b> — one click renders it instead of leaving source text.</td></tr>
+<tr><td>ASCII flow diagrams</td><td>Chains (<code>A | v B</code>), sequence diagrams (<code>Client |--- msg ---&gt;| Server</code>), box chains, and tree/bus/ring/star layouts become real diagrams — graphs land as editable Visual diagram blocks laid out like the art itself; sequences render as mermaid.</td></tr>
+<tr><td>Preformatted text</td><td>Recognized and kept intact rather than reflowed.</td></tr>
+<tr><td>Literal HTML markup</td><td>Choose: insert formatted, keep as an HTML code block, or keep as plain text. Pasted HTML is sanitized — scripts, embeds, and remote content are stripped — before becoming editable native content.</td></tr>
+<tr><td>Markdown source</td><td>Renders automatically: headings, lists, bold/italic, code, quotes, tables, and links become real formatting. Shift+paste keeps the literal text instead.</td></tr>
+</tbody></table>
+<div class="callout"><b>Right-click in the editor.</b> On selected text the context menu is Copy; on an image or a rendered canvas/mermaid diagram, <b>Copy image</b> copies a PNG — handy for chat and email.</div>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="diagrams-math.html"><b>Diagrams, visual canvas, and math</b><span>The complete visual diagram editor — templates, shapes, connectors, styling, layout, keyboard sheet — plus mermaid, AsciiMath, inline math, and paste-to-diagram.</span></a><a href="board-documents.html"><b>Board documents and knowledge feeds</b><span>Keep a board brief, write long-form documents with typed entries and comments, organize tabs, filter feeds, preserve drafts, and export or archive knowledge.</span></a><a href="kanban-boards-cards.html"><b>Kanban boards and cards</b><span>Structure boards and columns, create cards quickly, use rich card details, schedule work, focus columns, archive safely, and export board data.</span></a><a href="shortcuts-power-users.html"><b>Keyboard shortcuts and power-user workflows</b><span>The complete shortcut reference: global, editor, board, calendar, spreadsheet, and canvas-diagram keys — plus the mouse and paste power moves.</span></a></div></section>
       <nav class="doc-prevnext" aria-label="More guides in this section">
         <a href="board-documents.html">← Board documents and knowledge feeds</a>
-        <span></span>
+        <a href="diagrams-math.html">Diagrams, visual canvas, and math →</a>
       </nav>
     </article>
-    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#blocks">Insert blocks</a><a href="#formatting">Inline formatting and dates</a><a href="#turn-into">Turn content into another block</a><a href="#outliner">Toggles and outliner writing</a><a href="#diagrams">Code, diagrams, and math</a><a href="#mentions">Mentions and live references</a><a href="#smart-paste">Smart paste</a></aside>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#insert">Inserting blocks</a><a href="#block-catalog">The complete block catalog</a><a href="#outliner">Toggles and outliner writing</a><a href="#formatting">Inline formatting</a><a href="#dates">Date tokens</a><a href="#mentions">Mentions and live references</a><a href="#turn-into">Turn into — every transformation</a><a href="#tables">Editing tables</a><a href="#smart-paste">Smart paste — every recognized content type</a></aside>
   </div>
 </main>
 <div class="wrap"><footer>
