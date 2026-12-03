@@ -112,6 +112,20 @@
   });
 
 
+
+  // Copyable anchor links on documentation article headings.
+  var docArticle = document.querySelector(".doc-article");
+  if (docArticle) {
+    Array.prototype.slice.call(docArticle.querySelectorAll("h2[id]")).forEach(function (h) {
+      var a = document.createElement("a");
+      a.className = "anchor";
+      a.href = "#" + h.id;
+      a.setAttribute("aria-label", "Link to " + h.textContent);
+      a.textContent = "#";
+      h.appendChild(a);
+    });
+  }
+
   // Documentation filter.
   var docFilter = document.querySelector("[data-doc-filter]");
   if (docFilter) {

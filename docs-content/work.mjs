@@ -239,7 +239,7 @@ export const workSections = [
 <p>The composer toolbar intentionally keeps inline formatting only — structural blocks live in the / menu or Turn into. Available inline formatting:</p>
 <ul>
 <li><b>Bold</b>, <i>italic</i>, and <s>strikethrough</s>.</li>
-<li>==Highlight== — the ▨ button or <kbd>⌘⇧H</kbd>.</li>
+<li>Multi-color highlight — yellow, green, blue, or red. Select text, open the highlight color picker in the fixed or floating toolbar, and choose the meaning you want; the plain highlight button or <kbd>⌘⇧H</kbd> applies the default yellow.</li>
 <li>Text color and font choice.</li>
 <li>Alignment for the block.</li>
 <li>Links on selected text.</li>
@@ -280,6 +280,7 @@ export const workSections = [
 <tr><td>Preformatted text</td><td>Recognized and kept intact rather than reflowed.</td></tr>
 <tr><td>Literal HTML markup</td><td>Choose: insert formatted, keep as an HTML code block, or keep as plain text. Pasted HTML is sanitized — scripts, embeds, and remote content are stripped — before becoming editable native content.</td></tr>
 <tr><td>Markdown source</td><td>Renders automatically: headings, lists, bold/italic, code, quotes, tables, and links become real formatting. Shift+paste keeps the literal text instead.</td></tr>
+<tr><td>Network paths</td><td>A standalone pasted UNC path such as <code>\\\\server\\share\\folder\\file.xlsx</code> becomes a compact network-path chip with a copy button. Outlook local-path wrappers and network-share <code>file://</code> forms are cleaned to the underlying path; copying copies only that full path. The chip is evidence, not a web link, and paths with spaces are preserved when the clipboard contains whole path lines.</td></tr>
 </tbody></table>
 <div class="callout"><b>Right-click in the editor.</b> On selected text the context menu is Copy; on an image or a rendered canvas/mermaid diagram, <b>Copy image</b> copies a PNG — handy for chat and email.</div>`
       },

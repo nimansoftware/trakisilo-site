@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from 'fs'
 import { sections, updatedFor } from './docs-data.mjs'
 
 const SITE = 'https://nkunal1992.github.io/Trakisilo-site/'
-const VERSION = '20261129-1'
+const VERSION = '20261203-2'
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const topics = sections.flatMap((section) => section.topics.map((topic) => ({ ...topic, sectionId: section.id, sectionTitle: section.title })))
 const topicBySlug = new Map(topics.map((topic) => [topic.slug, topic]))
@@ -16,6 +16,7 @@ function nav(active, root = '') {
     <a href="${root}index.html">Home</a>
     <a href="${root}features.html">Features</a>
     <a href="${root}docs.html"${active ? ' class="on" aria-current="page"' : ''}>Documentation</a>
+    <a href="${root}blog.html">Blog</a>
     <a href="${root}guide.html">Guide</a>
     <a href="${root}index.html#faq">FAQ</a>
     <div class="media-theme" role="group" aria-label="Preview theme">
@@ -34,7 +35,7 @@ function footer(root = '') {
   return `<div class="wrap"><footer>
   <span>© 2026 Narayan Kunal</span>
   <span>
-    <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}guide.html">Guide</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+    <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}blog.html">Blog</a><a href="${root}guide.html">Guide</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
   </span>
 </footer></div>`
 }
@@ -114,8 +115,8 @@ ${nav(true)}
 <header class="docs-hero"><div class="wrap">
   <div class="docs-hero-copy">
     <p class="eyebrow">Documentation</p>
-    <h1>Learn Trakisilo one workflow at a time.</h1>
-    <p class="lead">Task-focused guides for planning work, writing knowledge, reusing clips, tracking time and protecting local data — written for the shipping Trakisilo ${updatedFor} app, with platform-specific behavior called out honestly.</p>
+    <h1>Learn Trakisilo by workflow, <span class="grad">not by trial and error.</span></h1>
+    <p class="lead">Task-focused guides for planning work, writing knowledge, reusing clips, tracking time and protecting local data — written for the shipping Trakisilo ${updatedFor} app, with explicit safety behavior and honest limitations.</p>
     <div class="docs-actions">
       <a class="btn btn-pri" href="docs/getting-started.html">Start here</a>
       <a class="btn btn-ghost" href="guide.html">Complete one-page guide</a>
@@ -179,6 +180,15 @@ ${nav(true, '../')}
       ${side}
     </aside>
     <article class="doc-article">
+      <script type="application/ld+json">${JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Documentation", "item": SITE + "docs.html" },
+          { "@type": "ListItem", "position": 2, "name": topic.sectionTitle, "item": SITE + "docs.html#" + topic.sectionId },
+          { "@type": "ListItem", "position": 3, "name": topic.title, "item": SITE + "docs/" + topic.slug + ".html" }
+        ]
+      }).replace(/</g, '\\u003c')}</script>
       <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#${topic.sectionId}">${esc(topic.sectionTitle)}</a><span>/</span><b>${esc(topic.title)}</b></nav>
       <header class="doc-topic-head">
         <div class="doc-card-meta">${typePill(topic)}<span class="doc-version">Applies to Trakisilo ${updatedFor}</span></div>
@@ -187,6 +197,7 @@ ${nav(true, '../')}
       </header>
       ${topic.body.trim()}
       ${topic.related?.length ? `<section class="doc-related"><h2>Related guides</h2><div>${related(topic)}</div></section>` : ''}
+      <p class="doc-feedback">Spotted an error or an outdated step? <a href="https://github.com/nkunal1992/Trakisilo-site/issues">Report a docs issue</a>.</p>
       <nav class="doc-prevnext" aria-label="More guides in this section">
         ${prev ? `<a href="${prev.slug}.html">← ${esc(prev.title)}</a>` : '<span></span>'}
         ${next ? `<a href="${next.slug}.html">${esc(next.title)} →</a>` : '<span></span>'}
@@ -206,6 +217,12 @@ function sitemap() {
     ['download.html', '0.9'],
     ['guide.html', '0.8'],
     ['docs.html', '0.9'],
+    ['blog.html', '0.7'],
+    ['blog/why-trakisilo.html', '0.8'],
+    ['blog/card-context.html', '0.7'],
+    ['blog/smart-paste.html', '0.7'],
+    ['blog/spreadsheet-in-task.html', '0.7'],
+    ['blog/memory-is-a-feature.html', '0.7'],
     ...topics.map((topic) => [`docs/${topic.slug}.html`, '0.7'])
   ]
   return `<?xml version="1.0" encoding="UTF-8"?>

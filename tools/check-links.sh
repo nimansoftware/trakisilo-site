@@ -15,8 +15,9 @@ from pathlib import Path
 from urllib.parse import urldefrag, unquote
 
 root = Path.cwd()
-pages = [Path(p) for p in ['index.html', 'features.html', 'download.html', 'guide.html', 'docs.html', '404.html']]
+pages = [Path(p) for p in ['index.html', 'features.html', 'download.html', 'guide.html', 'docs.html', 'blog.html', '404.html']]
 pages += sorted(Path('docs').glob('*.html'))
+pages += sorted(Path('blog').glob('*.html'))
 attrs = {'src', 'href', 'poster', 'data-src', 'data-src-light', 'data-poster-light'}
 
 class Scan(HTMLParser):
