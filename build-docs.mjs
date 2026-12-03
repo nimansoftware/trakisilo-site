@@ -33,7 +33,7 @@ function nav(active, root = '') {
 
 function footer(root = '') {
   return `<div class="wrap"><footer>
-  <span>© 2026 Narayan Kunal</span>
+  <span>© 2026 Niman Software</span>
   <span>
     <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}blog.html">Blog</a><a href="${root}guide.html">Guide</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
   </span>
@@ -68,7 +68,7 @@ function head({ title, description, path, root = '' }) {
     '@type': 'TechArticle',
     headline: title,
     description,
-    author: { '@type': 'Person', name: 'Narayan Kunal' },
+    author: { '@type': 'Organization', name: 'Niman Software' },
     about: { '@type': 'SoftwareApplication', name: 'Trakisilo', applicationCategory: 'ProductivityApplication', operatingSystem: 'Windows, macOS' }
   }).replace(/</g, '\\u003c')}</script>
 </head>
@@ -197,7 +197,7 @@ ${nav(true, '../')}
       </header>
       ${topic.body.trim()}
       ${topic.related?.length ? `<section class="doc-related"><h2>Related guides</h2><div>${related(topic)}</div></section>` : ''}
-      <p class="doc-feedback">Spotted an error or an outdated step? <a href="https://github.com/nkunal1992/Trakisilo-site/issues">Report a docs issue</a>.</p>
+      <p class="doc-feedback">Spotted an error or an outdated step? <a href="https://github.com/nimansoftware/trakisilo-site/issues">Report a docs issue</a>.</p>
       <nav class="doc-prevnext" aria-label="More guides in this section">
         ${prev ? `<a href="${prev.slug}.html">← ${esc(prev.title)}</a>` : '<span></span>'}
         ${next ? `<a href="${next.slug}.html">${esc(next.title)} →</a>` : '<span></span>'}

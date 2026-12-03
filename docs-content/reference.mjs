@@ -175,7 +175,7 @@ export const referenceSections = [
 <h2 id="attachments">Attachment or spreadsheet behavior</h2>
 <p>Spreadsheet attachments save back into Trakisilo when you choose Save. Closing with unsaved changes asks first. Mail and sheet contents are indexed, so use global search when you remember content but not the card. If a spreadsheet contains structures outside the documented viewer/editor behavior, keep the original file in your normal file system as the authoritative copy and use Trakisilo for working convenience.</p>
 <h2 id="support">Report a bug or request a feature</h2>
-<p>Use the in-app ? help panel for feature guidance. To report a bug or request a feature, open an issue on the public <a href="https://github.com/nkunal1992/Trakisilo-site/issues">Trakisilo-site issue tracker</a>. Include your platform, app version, exact steps, expected behavior, actual behavior, and whether a backup or Recently deleted item is involved.</p>
+<p>Use the in-app ? help panel for feature guidance. To report a bug or request a feature, open an issue on the public <a href="https://github.com/nimansoftware/trakisilo-site/issues">Trakisilo-site issue tracker</a>. Include your platform, app version, exact steps, expected behavior, actual behavior, and whether a backup or Recently deleted item is involved.</p>
 <div class="callout warning"><b>Do not share secrets.</b> Clips marked secret are masked in the UI, but do not paste secret values into public issues, screenshots, or logs.</div>`
       }
     ]
