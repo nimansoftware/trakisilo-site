@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Troubleshooting and platform notes — Trakisilo Documentation</title>
+<meta name="description" content="Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs." />
+<link rel="canonical" href="https://trakisilo.nimansoftware.com/docs/troubleshooting-platform.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Troubleshooting and platform notes — Trakisilo Documentation" />
+<meta property="og:description" content="Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://trakisilo.nimansoftware.com/docs/troubleshooting-platform.html" />
+<meta property="og:image" content="https://trakisilo.nimansoftware.com/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261203-2" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Troubleshooting and platform notes — Trakisilo Documentation","description":"Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing: every block, format, and paste</a><a href="diagrams-math.html">Diagrams, visual canvas, and math</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a class="on" href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Documentation","item":"https://trakisilo.nimansoftware.com/docs.html"},{"@type":"ListItem","position":2,"name":"Data and reference","item":"https://trakisilo.nimansoftware.com/docs.html#reference"},{"@type":"ListItem","position":3,"name":"Troubleshooting and platform notes","item":"https://trakisilo.nimansoftware.com/docs/troubleshooting-platform.html"}]}</script>
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#reference">Data and reference</a><span>/</span><b>Troubleshooting and platform notes</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Reference</span><span class="doc-minutes">7 min read</span><span class="doc-version">Applies to Trakisilo 2.1.18</span></div>
+        <h1>Troubleshooting and platform notes</h1>
+        <p class="lead">Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs.</p>
+      </header>
+      <p class="doc-intro">Most Trakisilo troubleshooting is platform or data-location oriented: macOS approval for the unsigned build, quick-paste permissions, shortcut conflicts, backup selection, or understanding what local-first does and does not mean.</p>
+<h2 id="platforms">Supported platforms and limits</h2>
+<table class="doc-table"><thead><tr><th>Platform</th><th>Distribution</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Windows</td><td>Microsoft Store</td><td>Windows 10 version 1809+ and Windows 11, x64 and ARM64. Store updates are automatic.</td></tr>
+<tr><td>macOS</td><td>DMG or Homebrew cask</td><td>macOS 10.15+, Apple Silicon and Intel. The build is unsigned, so first launch needs approval.</td></tr>
+<tr><td>Linux</td><td>Not supported yet</td><td>The download page invites feedback rather than pretending support exists.</td></tr>
+<tr><td>Mobile/sync</td><td>Not available</td><td>Offline local-first operation is deliberate; there is no mobile companion or cloud sync service.</td></tr>
+</tbody></table>
+<h2 id="mac-open">macOS says Trakisilo cannot be opened or verified</h2>
+<ol class="doc-steps">
+<li>Open the app once and let macOS show the unsigned-application warning.</li>
+<li>Open System Settings → Privacy &amp; Security.</li>
+<li>In Security, choose <b>Open Anyway</b> for Trakisilo.</li>
+<li>Confirm Open Anyway and authenticate once.</li>
+</ol>
+<p>This approval is needed once per version because the build is unsigned. The illustrated walkthrough is at <a href="../download.html#mac-first-launch">First launch on Mac</a>. Advanced users can remove quarantine with the documented Terminal command on that page, but only for software they trust.</p>
+<h2 id="quick-paste-permission">Quick paste opens but does not paste into the previous app</h2>
+<p>On macOS, automatic paste requires Accessibility permission so Trakisilo can send the paste keystroke back to the previous application. The picker shows a notice with an <b>Open settings</b> action when pasting is blocked. Enable Trakisilo in System Settings → Privacy &amp; Security → Accessibility.</p>
+<p>Copy mode does not need this permission: use <kbd>⌘↩</kbd> or Option-click to copy the clip, then paste it yourself. After app updates, macOS may ask again because permission is tied to the app signature.</p>
+<h2 id="shortcut-conflict">The quick-paste shortcut conflicts with another app</h2>
+<p>Open Settings → General → Quick-paste shortcut and choose a different combination. The default is <kbd>⌘⇧V</kbd>, but it is intentionally configurable because global shortcuts compete with other utilities.</p>
+<h2 id="missing-item">A card or clip disappeared</h2>
+<ol class="doc-steps">
+<li>Check Settings → Recently deleted. Deleted cards and clips stay there for 30 days.</li>
+<li>Restore the item if it is present; restore includes subtasks, comments, and attachments where applicable.</li>
+<li>If it is not present, check Settings → Data → Saved backups and restore a snapshot from before the deletion.</li>
+<li>Before restoring, use Export a copy if you need a separate copy of the current state. Restore already creates an automatic backup first, but a manual copy can still be useful evidence.</li>
+</ol>
+<h2 id="backup-questions">Backup and migration questions</h2>
+<p><b>Backups are not sync.</b> Export/import can move a workspace, but it does not continuously merge changes from two machines. If you use multiple machines, treat one as authoritative or manage exports deliberately.</p>
+<p><b>Automatic backups need a folder.</b> Choose the folder in Settings → Data. Retention keeps the last 5 snapshots plus the 15th, 30th, and end-of-month checkpoints.</p>
+<h2 id="attachments">Attachment or spreadsheet behavior</h2>
+<p>Spreadsheet attachments save back into Trakisilo when you choose Save. Closing with unsaved changes asks first. Mail and sheet contents are indexed, so use global search when you remember content but not the card. If a spreadsheet contains structures outside the documented viewer/editor behavior, keep the original file in your normal file system as the authoritative copy and use Trakisilo for working convenience.</p>
+<h2 id="support">Report a bug or request a feature</h2>
+<p>Use the in-app ? help panel for feature guidance. To report a bug or request a feature, open an issue on the public <a href="https://github.com/nkunal1992/Trakisilo-site/issues">Trakisilo-site issue tracker</a>. Include your platform, app version, exact steps, expected behavior, actual behavior, and whether a backup or Recently deleted item is involved.</p>
+<div class="callout warning"><b>Do not share secrets.</b> Clips marked secret are masked in the UI, but do not paste secret values into public issues, screenshots, or logs.</div>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="getting-started.html"><b>Get started with Trakisilo</b><span>Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.</span></a><a href="data-backup-settings.html"><b>Data, backup, restore, and settings</b><span>Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.</span></a><a href="clips-quick-paste.html"><b>Clips, quick paste, menus, and tray</b><span>Save reusable text, code, links, files, images, templates and forms; paste them anywhere with the floating picker, curated paste menus, or the tray.</span></a></div></section>
+      <p class="doc-feedback">Spotted an error or an outdated step? <a href="https://github.com/nkunal1992/Trakisilo-site/issues">Report a docs issue</a>.</p>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <a href="shortcuts-power-users.html">← Keyboard shortcuts and power-user workflows</a>
+        <span></span>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#platforms">Supported platforms and limits</a><a href="#mac-open">macOS says Trakisilo cannot be opened or verified</a><a href="#quick-paste-permission">Quick paste opens but does not paste into the previous app</a><a href="#shortcut-conflict">The quick-paste shortcut conflicts with another app</a><a href="#missing-item">A card or clip disappeared</a><a href="#backup-questions">Backup and migration questions</a><a href="#attachments">Attachment or spreadsheet behavior</a><a href="#support">Report a bug or request a feature</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../blog.html">Blog</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261203-2" defer></script>
+</body>
+</html>

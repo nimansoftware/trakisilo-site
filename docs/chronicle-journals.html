@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Chronicle journals and sections — Trakisilo Documentation</title>
+<meta name="description" content="Keep append-only dated logs for releases, decisions, risks, incidents, and project memory; organize sections, comment on entries, filter feeds, and export the record." />
+<link rel="canonical" href="https://trakisilo.nimansoftware.com/docs/chronicle-journals.html" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta property="og:title" content="Chronicle journals and sections — Trakisilo Documentation" />
+<meta property="og:description" content="Keep append-only dated logs for releases, decisions, risks, incidents, and project memory; organize sections, comment on entries, filter feeds, and export the record." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://trakisilo.nimansoftware.com/docs/chronicle-journals.html" />
+<meta property="og:image" content="https://trakisilo.nimansoftware.com/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../assets/site.css?v=20261203-2" />
+<script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Chronicle journals and sections — Trakisilo Documentation","description":"Keep append-only dated logs for releases, decisions, risks, incidents, and project memory; organize sections, comment on entries, filter feeds, and export the record.","author":{"@type":"Person","name":"Narayan Kunal"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav><div class="wrap">
+  <a class="brand" href="../index.html"><img src="../icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="../index.html">Home</a>
+    <a href="../features.html">Features</a>
+    <a href="../docs.html" class="on" aria-current="page">Documentation</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../guide.html">Guide</a>
+    <a href="../index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="../download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+<main id="main" class="doc-main wrap">
+  <div class="doc-layout">
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <a class="doc-back" href="../docs.html">← Documentation home</a>
+      <div class="doc-side-group">
+    <span>Start here</span>
+    <a href="getting-started.html">Get started with Trakisilo</a><a href="navigation-search.html">Navigation, command palette, and search</a>
+  </div><div class="doc-side-group">
+    <span>Plan and write</span>
+    <a href="kanban-boards-cards.html">Kanban boards and cards</a><a href="attachments-mail-spreadsheets.html">Attachments, mail, and spreadsheets</a><a href="board-documents.html">Board documents and knowledge feeds</a><a href="rich-editing.html">Rich editing: every block, format, and paste</a><a href="diagrams-math.html">Diagrams, visual canvas, and math</a>
+  </div><div class="doc-side-group">
+    <span>Capture and repeat</span>
+    <a href="clips-quick-paste.html">Clips, quick paste, menus, and tray</a><a href="time-tracking-calendar.html">Time tracking, leave, reports, and calendar</a><a href="processes.html">Processes and repeatable runs</a><a class="on" href="chronicle-journals.html">Chronicle journals and sections</a>
+  </div><div class="doc-side-group">
+    <span>Data and reference</span>
+    <a href="data-backup-settings.html">Data, backup, restore, and settings</a><a href="shortcuts-power-users.html">Keyboard shortcuts and power-user workflows</a><a href="troubleshooting-platform.html">Troubleshooting and platform notes</a>
+  </div>
+    </aside>
+    <article class="doc-article">
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Documentation","item":"https://trakisilo.nimansoftware.com/docs.html"},{"@type":"ListItem","position":2,"name":"Capture and repeat","item":"https://trakisilo.nimansoftware.com/docs.html#flow"},{"@type":"ListItem","position":3,"name":"Chronicle journals and sections","item":"https://trakisilo.nimansoftware.com/docs/chronicle-journals.html"}]}</script>
+      <nav class="doc-breadcrumb" aria-label="Breadcrumb"><a href="../docs.html">Documentation</a><span>/</span><a href="../docs.html#flow">Capture and repeat</a><span>/</span><b>Chronicle journals and sections</b></nav>
+      <header class="doc-topic-head">
+        <div class="doc-card-meta"><span class="doc-kind">Guide</span><span class="doc-minutes">7 min read</span><span class="doc-version">Applies to Trakisilo 2.1.18</span></div>
+        <h1>Chronicle journals and sections</h1>
+        <p class="lead">Keep append-only dated logs for releases, decisions, risks, incidents, and project memory; organize sections, comment on entries, filter feeds, and export the record.</p>
+      </header>
+      <p class="doc-intro">Chronicle is an append-only journal system for remembering what happened and why. It answers questions such as “what changed this week?”, “when did we decide that?”, and “what was risky about this release?”</p>
+<figure class="doc-media frame"><img src="../assets/p/chronicle.webp" data-src-light="../assets/p-light/chronicle.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Trakisilo chronicle journal with typed entries, sections, and timeline" /><figcaption>Chronicles are dated feeds of typed entries, with sections and comments for long-running project memory.</figcaption></figure>
+<h2 id="create">Create a chronicle and entry</h2>
+<ol class="doc-steps">
+<li>Use + in the Chronicle rail to create a chronicle.</li>
+<li>Pick a type chip — note, release, decision, or risk — and write the entry.</li>
+<li>Add the entry. Entries form a dated timeline.</li>
+<li>Comment on entries through the count pill or chat icon; comments open in a focused popup.</li>
+<li>Archive the chronicle when the topic closes.</li>
+</ol>
+<p>Entry types are editable later through Edit, so a note can become a decision or risk when its meaning becomes clearer. The editor is the same rich editor used in cards and board documents.</p>
+<h2 id="sections">Sections</h2>
+<p>Sections split a chronicle's timeline into named streams such as Decisions, Incidents, or Follow-ups. They nest under the chronicle row in the left rail; click one to filter the page. Use ＋ New section to create one, and right-click a section to rename, reorder, or delete it.</p>
+<p>Deleting a section returns its entries to General — the entries are not deleted. <b>All entries</b> still shows the whole log. Each section keeps its own draft, so an unfinished incident note does not overwrite an unfinished decision.</p>
+<h2 id="feed">Filter and sort the timeline</h2>
+<p>Like board documents, chronicle feeds support kind chips, text filtering, sorting by date, edit recency, comment count, or entry type, and Today / Yesterday / date grouping. The sort choice is remembered per chronicle.</p>
+<h2 id="export">Export and archive</h2>
+<p>The chronicle menu can export Markdown or a standalone HTML file that preserves formatting, diagrams, math, and images. A print preview can be saved as PDF through the system print panel. Chronicles archive rather than disappearing, keeping the historical record recoverable.</p>
+<h2 id="workflow">Use Chronicle as project memory</h2>
+<ul class="check-list">
+<li>Write decisions when they are made, including alternatives that were rejected.</li>
+<li>Write release entries when artifacts ship, not only when something breaks.</li>
+<li>Use risk entries for uncertainty that deserves a visible timeline.</li>
+<li>Comment on the entry when later evidence arrives instead of rewriting history.</li>
+<li>Use board documents for knowledge attached to a board; use chronicles for dated memory across time.</li>
+</ul>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="board-documents.html"><b>Board documents and knowledge feeds</b><span>Keep a board brief, write long-form documents with typed entries and comments, organize tabs, filter feeds, preserve drafts, and export or archive knowledge.</span></a><a href="processes.html"><b>Processes and repeatable runs</b><span>Turn repeat work into templates with phases, form fields, conditional steps, and pitfalls; execute runs with notes, verification, pause/resume, and saved history.</span></a><a href="rich-editing.html"><b>Rich editing: every block, format, and paste</b><span>The complete shared editor reference: all 20 slash-menu blocks, inline formatting, date tokens, mentions, toggles, turn-into actions, table editing, and smart paste.</span></a></div></section>
+      <p class="doc-feedback">Spotted an error or an outdated step? <a href="https://github.com/nkunal1992/Trakisilo-site/issues">Report a docs issue</a>.</p>
+      <nav class="doc-prevnext" aria-label="More guides in this section">
+        <a href="processes.html">← Processes and repeatable runs</a>
+        <span></span>
+      </nav>
+    </article>
+    <aside class="doc-toc" aria-label="On this page"><span>On this page</span><a href="#create">Create a chronicle and entry</a><a href="#sections">Sections</a><a href="#feed">Filter and sort the timeline</a><a href="#export">Export and archive</a><a href="#workflow">Use Chronicle as project memory</a></aside>
+  </div>
+</main>
+<div class="wrap"><footer>
+  <span>© 2026 Narayan Kunal</span>
+  <span>
+    <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../blog.html">Blog</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+  </span>
+</footer></div>
+<script src="../assets/site.js?v=20261203-2" defer></script>
+</body>
+</html>
