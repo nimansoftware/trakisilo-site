@@ -35,7 +35,7 @@ function footer(root = '') {
   return `<div class="wrap"><footer>
   <span>© 2026 Niman Software</span>
   <span>
-    <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}blog.html">Blog</a><a href="${root}guide.html">Guide</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+    <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}blog.html">Blog</a><a href="${root}guide.html">Guide</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="${root}privacy.html">Privacy</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
   </span>
 </footer></div>`
 }
@@ -218,6 +218,7 @@ function sitemap() {
     ['guide.html', '0.8'],
     ['docs.html', '0.9'],
     ['blog.html', '0.7'],
+    ['privacy.html', '0.3'],
     ['blog/why-trakisilo.html', '0.8'],
     ['blog/card-context.html', '0.7'],
     ['blog/smart-paste.html', '0.7'],
