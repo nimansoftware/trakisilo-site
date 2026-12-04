@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b0f17" />
+<title>Trakisilo release notes — what’s new, by release series</title>
+<meta name="description" content="Customer-facing Trakisilo changelog grouped by release series: export and backups, ASCII-to-diagram paste, the spreadsheet editor, search upgrades, the Liquid Glass redesign, and the 1.x foundation." />
+<link rel="canonical" href="https://trakisilo.nimansoftware.com/release-notes.html" />
+<meta property="og:title" content="Trakisilo release notes" />
+<meta property="og:description" content="What’s new in Trakisilo — a customer-facing changelog grouped by release series." />
+<meta property="og:image" content="https://trakisilo.nimansoftware.com/assets/og.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Trakisilo" />
+<meta property="og:url" content="https://trakisilo.nimansoftware.com/release-notes.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css?v=20261204-2" />
+  <script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav><div class="wrap">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="28" height="28" />Trakisilo</a>
+  <div class="nav-links" id="navlinks">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="docs.html">Documentation</a>
+    <a href="blog.html">Blog</a>
+    <a href="guide.html">Guide</a>
+    <a href="release-notes.html" class="on" aria-current="page">Release notes</a>
+    <a href="index.html#faq">FAQ</a>
+    <div class="media-theme" role="group" aria-label="Preview theme">
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </div>
+  <div class="nav-cta">
+    <a class="nav-dl" href="download.html">Download</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap">
+
+<header class="hero slim">
+  <p class="eyebrow">Release notes</p>
+  <h1>What’s new in <span class="grad">Trakisilo.</span></h1>
+  <p class="lead">Trakisilo ships in small, frequent increments — grouped here by release series so individual patches don’t fragment the story. Everything below shipped in the Microsoft Store build; nothing here is a roadmap item. Updates install automatically.</p>
+</header>
+
+<section class="rel-series" id="v212">
+  <div class="rel-head">
+    <div>
+      <h2>Export anywhere, backed up automatically</h2>
+      <p class="rel-range">2.1.15 – 2.1.18 · 27 November – 3 December 2026 · latest</p>
+    </div>
+  </div>
+  <div class="rel-grid">
+    <div class="rel-item">
+      <h3>Automatic daily backups</h3>
+      <p>Turn on automatic backups in Settings → Data and Trakisilo keeps daily snapshots in a folder you choose, prunes old ones, and lists them for one-step restore.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Export chronicles and docs as HTML</h3>
+      <p>Any chronicle or board document exports as a standalone HTML file — with cover page, attribution, themes, and control over which tabs are included. A print preview overlay produces clean PDFs via the system print dialog.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Exports you can actually read</h3>
+      <p>Attachments stay alive inside exported files: images open in a lightbox, spreadsheets and mail expand in place, and every attachment carries a download chip.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Board archive</h3>
+      <p>Right-click a board to archive it — finished projects leave the rail without losing anything, and archived cards drop out of global search until you bring the board back.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Multi-color text highlighting</h3>
+      <p>Highlight text in several colors in every rich editor — docs, chronicles, card descriptions, and comments.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Small, sharp details</h3>
+      <p>Pasted network paths render as copyable chips, and long attachment filenames no longer break their layout.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rel-series" id="v21">
+  <div class="rel-head">
+    <div>
+      <h2>Sketches become diagrams, documents grow spreadsheets</h2>
+      <p class="rel-range">2.1.0 – 2.1.14 · 17 – 25 November 2026</p>
+    </div>
+  </div>
+  <div class="rel-grid">
+    <div class="rel-item">
+      <h3>Paste ASCII art, get editable diagrams</h3>
+      <p>Paste a plain-text flowchart, tree, or sequence sketch and Trakisilo offers to insert it as a real canvas diagram — nodes placed from the artwork, connectors routed automatically, fully editable afterwards.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Copy any diagram as a PNG</h3>
+      <p>Right-click a rendered diagram or image anywhere — including inside saved entries — and copy it as a real PNG, ready for chat, mail, or slides.</p>
+    </div>
+    <div class="rel-item">
+      <h3>A real spreadsheet editor in every document</h3>
+      <p>Create and edit spreadsheets in place: a formula engine with a function library and AutoSum, cell formats and styling, fill handle, freeze panes, find and replace, worksheet tabs, and Excel-style keyboard editing.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Search that takes you to the exact spot</h3>
+      <p>Exact-phrase matching, a floating session rail with every hit grouped by surface, a find bar that marks matches in place, and deep links that open inside mail and spreadsheet attachments at the matching location.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Dates type themselves</h3>
+      <p>Type a date naturally in any composer and it expands into a semantic date chip — no picker needed for the common case.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Richer kanban boards</h3>
+      <p>Card faces carry description excerpts, checklist progress, and covers with a density toggle; boards get emoji icons and tinted column headers; Focus Mode and due-date hashtags like <code>#friday</code> speed up triage.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Smarter paste everywhere</h3>
+      <p>An options dialog appears when a clipboard could mean more than one thing, and pasted markdown renders as formatted content instead of raw syntax.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rel-series" id="v20">
+  <div class="rel-head">
+    <div>
+      <h2>The Liquid Glass redesign, mail and Excel in attachments</h2>
+      <p class="rel-range">2.0 series · 15 – 17 November 2026</p>
+    </div>
+  </div>
+  <div class="rel-grid">
+    <div class="rel-item">
+      <h3>Liquid Glass interface</h3>
+      <p>The whole workspace moved to the glass system: an aurora canvas, floating navigation, translucent surfaces, and a slim activity rail — in both dark and light themes.</p>
+    </div>
+    <div class="rel-item">
+      <h3>A frameless, integrated window</h3>
+      <p>The title bar merged into the app: platform-correct window controls, drag regions everywhere you’d expect, and a single slim strip instead of double chrome.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Outlook mail attachments</h3>
+      <p>Attach .eml and .msg files and read them in-app — long reply chains collapse into one section per reply with sender and date labels, and forwarded messages render their embedded content.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Excel and CSV viewer</h3>
+      <p>Spreadsheet attachments open in-app as a multi-sheet viewer with column filtering and search — no need to leave the workspace to check a number.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Right-click copy</h3>
+      <p>Selected text and images copy straight from the context menu, everywhere in the app.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rel-series" id="v1x">
+  <div class="rel-head">
+    <div>
+      <h2>The 1.x foundation</h2>
+      <p class="rel-range">1.x series · 30 September – 14 November 2026</p>
+    </div>
+  </div>
+  <div class="rel-grid">
+    <div class="rel-item">
+      <h3>Processes and Chronicle</h3>
+      <p>The process library turned repeated work into reusable templates with guided, resumable runs. Chronicle journals arrived as append-only, dated logs for decisions, releases, and risks.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Themes and the design transformation</h3>
+      <p>Dark, light, and system themes with accent, contrast, density, and text-size controls — plus a complete sweep to a single icon language, skeleton loading, and unified controls.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Board documents</h3>
+      <p>Every board gained a document home: a brief plus typed, dated entries with comments — project memory next to the work itself.</p>
+    </div>
+    <div class="rel-item">
+      <h3>The rich editor grew up</h3>
+      <p>Slash-menu blocks — callouts, toggles, mermaid diagrams, table editing, math — plus @mentions of work items with live status, card-to-card links, and per-card colors.</p>
+    </div>
+    <div class="rel-item">
+      <h3>Forgiving by default</h3>
+      <p>Deletes across the app became undoable toast actions, and drafts follow the document or chronicle they belong to instead of evaporating.</p>
+    </div>
+    <div class="rel-item">
+      <h3>The visual canvas editor</h3>
+      <p>Diagrams became a drag-and-drop canvas: shapes, typed connectors with endpoint editing, templates, and keyboard nudging — the same editor ASCII paste now targets.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rel-series" id="v01">
+  <div class="rel-head">
+    <div>
+      <h2>Initial release</h2>
+      <p class="rel-range">0.1 – 1.0 · September 2026</p>
+    </div>
+  </div>
+  <div class="rel-grid">
+    <div class="rel-item">
+      <h3>One private workspace</h3>
+      <p>The first Microsoft Store release shipped the core loop: kanban boards with nested subtasks, a clipboard vault with global quick-paste, time tracking with timesheets and reports, and a calendar — free, offline, no account.</p>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>Free forever. Updates install themselves.</h2>
+  <div class="cta-row">
+    <a class="cta-win" href="https://apps.microsoft.com/detail/9P67BLH3H7P0"><img class="badge-store" src="assets/ms-badge.svg" alt="Get it from Microsoft" width="176" height="48" /></a>
+  </div>
+</div>
+
+</main>
+
+<div class="wrap">
+  <footer>
+    <span>© 2026 Niman Software</span>
+    <span>
+      <a href="index.html">Home</a><a href="features.html">Features</a><a href="docs.html">Documentation</a><a href="blog.html">Blog</a><a href="guide.html">Guide</a><a href="release-notes.html">Release notes</a><a href="download.html">Download</a><a href="index.html#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+    </span>
+  </footer>
+</div>
+
+<script src="assets/site.js?v=20261204-2" defer></script>
+</body>
+</html>

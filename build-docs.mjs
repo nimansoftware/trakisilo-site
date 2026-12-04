@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from 'fs'
 import { sections, updatedFor } from './docs-data.mjs'
 
 const SITE = 'https://trakisilo.nimansoftware.com/'
-const VERSION = '20261204-1'
+const VERSION = '20261204-2'
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const topics = sections.flatMap((section) => section.topics.map((topic) => ({ ...topic, sectionId: section.id, sectionTitle: section.title })))
 const topicBySlug = new Map(topics.map((topic) => [topic.slug, topic]))
@@ -18,6 +18,7 @@ function nav(active, root = '') {
     <a href="${root}docs.html"${active ? ' class="on" aria-current="page"' : ''}>Documentation</a>
     <a href="${root}blog.html">Blog</a>
     <a href="${root}guide.html">Guide</a>
+    <a href="${root}release-notes.html">Release notes</a>
     <a href="${root}index.html#faq">FAQ</a>
     <div class="media-theme" role="group" aria-label="Preview theme">
       <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
@@ -35,7 +36,7 @@ function footer(root = '') {
   return `<div class="wrap"><footer>
   <span>© 2026 Niman Software</span>
   <span>
-    <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}blog.html">Blog</a><a href="${root}guide.html">Guide</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="${root}privacy.html">Privacy</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
+    <a href="${root}index.html">Home</a><a href="${root}features.html">Features</a><a href="${root}docs.html">Documentation</a><a href="${root}blog.html">Blog</a><a href="${root}guide.html">Guide</a><a href="${root}release-notes.html">Release notes</a><a href="${root}download.html">Download</a><a href="${root}index.html#faq">FAQ</a><a href="${root}privacy.html">Privacy</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
   </span>
 </footer></div>`
 }
@@ -218,6 +219,7 @@ function sitemap() {
     ['guide.html', '0.8'],
     ['docs.html', '0.9'],
     ['blog.html', '0.7'],
+    ['release-notes.html', '0.6'],
     ['privacy.html', '0.3'],
     ['blog/why-trakisilo.html', '0.8'],
     ['blog/card-context.html', '0.7'],
