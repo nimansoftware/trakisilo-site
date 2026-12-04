@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from 'fs'
 import { sections, updatedFor } from './docs-data.mjs'
 
 const SITE = 'https://trakisilo.nimansoftware.com/'
-const VERSION = '20261203-2'
+const VERSION = '20261204-1'
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const topics = sections.flatMap((section) => section.topics.map((topic) => ({ ...topic, sectionId: section.id, sectionTitle: section.title })))
 const topicBySlug = new Map(topics.map((topic) => [topic.slug, topic]))

@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://trakisilo.nimansoftware.com/assets/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="../assets/site.css?v=20261203-2" />
+<link rel="stylesheet" href="../assets/site.css?v=20261204-1" />
 <script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Troubleshooting and platform notes — Trakisilo Documentation","description":"Resolve macOS first-launch and quick-paste permission prompts, shortcut conflicts, missing items, backup questions, platform limits, and where to report bugs.","author":{"@type":"Organization","name":"Niman Software"},"about":{"@type":"SoftwareApplication","name":"Trakisilo","applicationCategory":"ProductivityApplication","operatingSystem":"Windows, macOS"}}</script>
 </head>
@@ -72,7 +72,7 @@
 <h2 id="platforms">Supported platforms and limits</h2>
 <table class="doc-table"><thead><tr><th>Platform</th><th>Distribution</th><th>Notes</th></tr></thead><tbody>
 <tr><td>Windows</td><td>Microsoft Store</td><td>Windows 10 version 1809+ and Windows 11, x64 and ARM64. Store updates are automatic.</td></tr>
-<tr><td>macOS</td><td>DMG or Homebrew cask</td><td>macOS 10.15+, Apple Silicon and Intel. The build is unsigned, so first launch needs approval.</td></tr>
+<tr><td>macOS</td><td>Coming soon</td><td>macOS 10.15+, Apple Silicon and Intel. The build is unsigned, so first launch needs approval.</td></tr>
 <tr><td>Linux</td><td>Not supported yet</td><td>The download page invites feedback rather than pretending support exists.</td></tr>
 <tr><td>Mobile/sync</td><td>Not available</td><td>Offline local-first operation is deliberate; there is no mobile companion or cloud sync service.</td></tr>
 </tbody></table>
@@ -83,7 +83,7 @@
 <li>In Security, choose <b>Open Anyway</b> for Trakisilo.</li>
 <li>Confirm Open Anyway and authenticate once.</li>
 </ol>
-<p>This approval is needed once per version because the build is unsigned. The illustrated walkthrough is at <a href="../download.html#mac-first-launch">First launch on Mac</a>. Advanced users can remove quarantine with the documented Terminal command on that page, but only for software they trust.</p>
+<p>This approval is needed once per version because the build is unsigned. Advanced users can instead remove the quarantine attribute with <code>xattr -dr com.apple.quarantine /Applications/Trakisilo.app</code>, but only for software they trust.</p>
 <h2 id="quick-paste-permission">Quick paste opens but does not paste into the previous app</h2>
 <p>On macOS, automatic paste requires Accessibility permission so Trakisilo can send the paste keystroke back to the previous application. The picker shows a notice with an <b>Open settings</b> action when pasting is blocked. Enable Trakisilo in System Settings → Privacy &amp; Security → Accessibility.</p>
 <p>Copy mode does not need this permission: use <kbd>⌘↩</kbd> or Option-click to copy the clip, then paste it yourself. After app updates, macOS may ask again because permission is tied to the app signature.</p>
@@ -104,7 +104,7 @@
 <h2 id="support">Report a bug or request a feature</h2>
 <p>Use the in-app ? help panel for feature guidance. To report a bug or request a feature, open an issue on the public <a href="https://github.com/nimansoftware/trakisilo-site/issues">Trakisilo-site issue tracker</a>. Include your platform, app version, exact steps, expected behavior, actual behavior, and whether a backup or Recently deleted item is involved.</p>
 <div class="callout warning"><b>Do not share secrets.</b> Clips marked secret are masked in the UI, but do not paste secret values into public issues, screenshots, or logs.</div>
-      <section class="doc-related"><h2>Related guides</h2><div><a href="getting-started.html"><b>Get started with Trakisilo</b><span>Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.</span></a><a href="data-backup-settings.html"><b>Data, backup, restore, and settings</b><span>Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.</span></a><a href="clips-quick-paste.html"><b>Clips, quick paste, menus, and tray</b><span>Save reusable text, code, links, files, images, templates and forms; paste them anywhere with the floating picker, curated paste menus, or the tray.</span></a></div></section>
+      <section class="doc-related"><h2>Related guides</h2><div><a href="getting-started.html"><b>Get started with Trakisilo</b><span>Install Trakisilo on Windows, open the workspace, create your first board and card, and understand the local-first data model.</span></a><a href="data-backup-settings.html"><b>Data, backup, restore, and settings</b><span>Understand local-first storage, configure automatic backups, restore snapshots, export/import copies, recover recently deleted items, use the demo sandbox, and personalize the app.</span></a><a href="clips-quick-paste.html"><b>Clips, quick paste, menus, and tray</b><span>Save reusable text, code, links, files, images, templates and forms; paste them anywhere with the floating picker, curated paste menus, or the tray.</span></a></div></section>
       <p class="doc-feedback">Spotted an error or an outdated step? <a href="https://github.com/nimansoftware/trakisilo-site/issues">Report a docs issue</a>.</p>
       <nav class="doc-prevnext" aria-label="More guides in this section">
         <a href="shortcuts-power-users.html">← Keyboard shortcuts and power-user workflows</a>
@@ -120,6 +120,6 @@
     <a href="../index.html">Home</a><a href="../features.html">Features</a><a href="../docs.html">Documentation</a><a href="../blog.html">Blog</a><a href="../guide.html">Guide</a><a href="../download.html">Download</a><a href="../index.html#faq">FAQ</a><a href="../privacy.html">Privacy</a><a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>
   </span>
 </footer></div>
-<script src="../assets/site.js?v=20261203-2" defer></script>
+<script src="../assets/site.js?v=20261204-1" defer></script>
 </body>
 </html>

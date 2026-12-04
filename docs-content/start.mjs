@@ -8,7 +8,7 @@ export const startSections = [
       {
         slug: 'getting-started', kind: 'Start here', minutes: '6 min read',
         title: 'Get started with Trakisilo',
-        summary: 'Install Trakisilo on Windows or macOS, open the workspace, create your first board and card, and understand the local-first data model.',
+        summary: 'Install Trakisilo on Windows, open the workspace, create your first board and card, and understand the local-first data model.',
         related: ['navigation-search', 'kanban-boards-cards', 'data-backup-settings', 'troubleshooting-platform'],
         body: `
 <p class="doc-intro">Trakisilo is a private desktop workspace that combines kanban boards, rich documents, saved clips, time tracking, calendar, repeatable processes, and chronicle journals. It is free, offline-first, and requires no account.</p>
@@ -17,9 +17,8 @@ export const startSections = [
 <ol class="doc-steps">
 <li>Open the <a href="../download.html">download page</a>.</li>
 <li>On Windows, install from the Microsoft Store. Windows 10 version 1809 or later and Windows 11 are supported on x64 and ARM64.</li>
-<li>On macOS, use the universal DMG or <code>brew install --cask nkunal1992/tap/trakisilo</code>. macOS 10.15 or later is supported on Apple Silicon and Intel.</li>
+<li>macOS is coming soon — the Mac version will appear on the download page when it is ready.</li>
 </ol>
-<div class="callout warning"><b>macOS first launch.</b> The macOS build is unsigned, so the first launch of each version needs the one-time <b>Open Anyway</b> approval in System Settings → Privacy &amp; Security. The detailed walkthrough is on the <a href="../download.html#mac-first-launch">download page</a>.</div>
 <h2 id="workspace">2. Understand the workspace</h2>
 <p>The left activity rail is the top-level navigation. Board, Chronicle, Clips, Calendar, Time, and Processes are separate views; Settings and Help sit at the bottom of the same rail. Inside Board, a second rail lists your boards and board groups.</p>
 <table class="doc-table"><thead><tr><th>Surface</th><th>What it holds</th><th>Typical use</th></tr></thead><tbody>

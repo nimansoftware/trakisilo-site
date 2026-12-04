@@ -145,7 +145,7 @@ export const referenceSections = [
 <h2 id="platforms">Supported platforms and limits</h2>
 <table class="doc-table"><thead><tr><th>Platform</th><th>Distribution</th><th>Notes</th></tr></thead><tbody>
 <tr><td>Windows</td><td>Microsoft Store</td><td>Windows 10 version 1809+ and Windows 11, x64 and ARM64. Store updates are automatic.</td></tr>
-<tr><td>macOS</td><td>DMG or Homebrew cask</td><td>macOS 10.15+, Apple Silicon and Intel. The build is unsigned, so first launch needs approval.</td></tr>
+<tr><td>macOS</td><td>Coming soon</td><td>macOS 10.15+, Apple Silicon and Intel. The build is unsigned, so first launch needs approval.</td></tr>
 <tr><td>Linux</td><td>Not supported yet</td><td>The download page invites feedback rather than pretending support exists.</td></tr>
 <tr><td>Mobile/sync</td><td>Not available</td><td>Offline local-first operation is deliberate; there is no mobile companion or cloud sync service.</td></tr>
 </tbody></table>
@@ -156,7 +156,7 @@ export const referenceSections = [
 <li>In Security, choose <b>Open Anyway</b> for Trakisilo.</li>
 <li>Confirm Open Anyway and authenticate once.</li>
 </ol>
-<p>This approval is needed once per version because the build is unsigned. The illustrated walkthrough is at <a href="../download.html#mac-first-launch">First launch on Mac</a>. Advanced users can remove quarantine with the documented Terminal command on that page, but only for software they trust.</p>
+<p>This approval is needed once per version because the build is unsigned. Advanced users can instead remove the quarantine attribute with <code>xattr -dr com.apple.quarantine /Applications/Trakisilo.app</code>, but only for software they trust.</p>
 <h2 id="quick-paste-permission">Quick paste opens but does not paste into the previous app</h2>
 <p>On macOS, automatic paste requires Accessibility permission so Trakisilo can send the paste keystroke back to the previous application. The picker shows a notice with an <b>Open settings</b> action when pasting is blocked. Enable Trakisilo in System Settings → Privacy &amp; Security → Accessibility.</p>
 <p>Copy mode does not need this permission: use <kbd>⌘↩</kbd> or Option-click to copy the clip, then paste it yourself. After app updates, macOS may ask again because permission is tied to the app signature.</p>

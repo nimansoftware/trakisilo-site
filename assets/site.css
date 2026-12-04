@@ -362,9 +362,6 @@ footer a:hover { color: var(--text); }
 .step-fig figcaption b { color: var(--text); }
 .terminal { margin: 8px 0 40px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
 .terminal summary { cursor: pointer; font-weight: 600; }
-/* OS-aware ordering: on macOS the Mac CTA leads, on Windows the Store leads. */
-html[data-os="mac"] .hero-cta .cta-win, html[data-os="mac"] .cta-row .cta-win { order: 2; }
-html[data-os="mac"] .hero-cta .cta-mac, html[data-os="mac"] .cta-row .cta-mac { order: -1; }
 
 /* ==== Mac guide — recreated dialogs (macOS dark-mode style) ==== */
 .mdlg {

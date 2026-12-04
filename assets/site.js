@@ -85,8 +85,7 @@
     }
     document.documentElement.dataset.os = os;
     document.querySelectorAll(".nav-dl").forEach(function (a) {
-      if (os === "mac") a.textContent = "Download for Mac";
-      else if (os === "win") a.textContent = "Download for Windows";
+      if (os === "win") a.textContent = "Download for Windows";
     });
   })();
 

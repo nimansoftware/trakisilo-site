@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#0b0f17" />
 <title>Trakisilo — Offline Kanban, Clipboard & Time Tracker for Windows & Mac</title>
-<meta name="description" content="Free, offline-first task manager for Windows and macOS: kanban boards, clipboard manager with quick-paste, time tracking with weekly timesheets, journals and docs. No account, no cloud." />
+<meta name="description" content="Free, offline-first task manager for Windows: kanban boards, clipboard manager with quick-paste, time tracking with weekly timesheets, journals and docs. No account, no cloud. macOS coming soon." />
 <link rel="canonical" href="https://trakisilo.nimansoftware.com/" />
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -22,21 +22,18 @@
 <meta name="twitter:description" content="Offline-first kanban + clipboard manager + time tracker. Free. No account, no cloud." />
 <meta name="twitter:image" content="https://trakisilo.nimansoftware.com/assets/og.png" />
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="assets/site.css?v=20261203-2" />
+<link rel="stylesheet" href="assets/site.css?v=20261204-1" />
   <script>try{if(localStorage.getItem("trak-media-theme")==="light")document.documentElement.dataset.media="light"}catch(e){}</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Trakisilo",
-  "operatingSystem": "Windows 10, Windows 11, macOS 10.15+",
+  "operatingSystem": "Windows 10, Windows 11",
   "applicationCategory": "ProductivityApplication",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "installUrl": "https://apps.microsoft.com/detail/9P67BLH3H7P0",
-  "downloadUrl": [
-    "https://apps.microsoft.com/detail/9P67BLH3H7P0",
-    "https://github.com/nkunal1992/Trakisilo-site/releases/latest/download/Trakisilo-macOS-universal.dmg"
-  ],
+  "downloadUrl": "https://apps.microsoft.com/detail/9P67BLH3H7P0",
   "author": {"@type":"Organization","name":"Niman Software"}
 }
 </script>
@@ -62,7 +59,7 @@
     {"@type": "Question", "name": "Is there sync or a mobile app?",
      "acceptedAnswer": {"@type": "Answer", "text": "No — offline is a deliberate design choice, not a missing feature. Your data never lives on someone else's server."}},
     {"@type": "Question", "name": "Which platforms does it run on?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Windows 10 (1809+) and 11 on x64 and ARM64 via the Microsoft Store; macOS 10.15+ on Apple Silicon and Intel via brew or DMG (unsigned — approve once via System Settings → Open Anyway)."}},
+     "acceptedAnswer": {"@type": "Answer", "text": "Windows 10 (1809+) and 11 on x64 and ARM64 via the Microsoft Store. A macOS version is coming soon."}},
     {"@type": "Question", "name": "How do I report a bug or request a feature?",
      "acceptedAnswer": {"@type": "Answer", "text": "Through the in-app ? help panel or the feedback link on this site."}}
   ]
@@ -98,12 +95,11 @@
 <header class="hero">
   <div class="row">
     <div>
-      <p class="eyebrow">Free &middot; Offline &middot; Windows + macOS</p>
+      <p class="eyebrow">Free &middot; Offline &middot; Windows</p>
       <h1>Tasks, clips, and time — <span class="grad">one private workspace</span>.</h1>
       <p class="lead">Kanban boards, a clipboard vault with a global quick-paste, time tracking with timesheets, project docs and a journal — all on your machine. No account. No cloud. No subscription.</p>
       <div class="hero-cta">
         <a class="cta-win" href="https://apps.microsoft.com/detail/9P67BLH3H7P0"><img class="badge-store" src="assets/ms-badge.svg" alt="Get it from Microsoft" width="190" height="52" /></a>
-        <a class="dl-btn cta-mac" href="download.html">Download for Mac</a>
         <a class="more" href="features.html">See every feature →</a>
         <a class="more" href="blog/why-trakisilo.html">Why Trakisilo exists →</a>
       </div>
@@ -111,7 +107,8 @@
         <span class="fact"><b>✓</b> 100% free</span>
         <span class="fact"><b>✓</b> Fully offline</span>
         <span class="fact"><b>✓</b> No account</span>
-        <span class="fact"><b>✓</b> Windows &amp; macOS</span>
+        <span class="fact"><b>✓</b> Windows 10 &amp; 11</span>
+        <span class="fact">macOS coming soon</span>
       </div>
     </div>
     <figure class="frame glow">
@@ -131,7 +128,6 @@
       <span class="fact">Mail &amp; Excel content search</span>
       <span class="fact">Glass interface, dark &amp; light</span>
     </div>
-    <p style="margin:22px 0 0"><a href="https://github.com/nkunal1992/Trakisilo-site/releases/latest">Release notes &amp; downloads →</a></p>
   </div>
 </section>
 
@@ -267,7 +263,7 @@
     <details><summary>How do I back up or move to a new PC?</summary><p>Settings → Data → Automatic backups keeps daily snapshots in a folder you choose; Export a copy makes an ad-hoc backup anywhere. On the new machine, Import backup restores it in one step.</p></details>
     <details><summary>Does the clipboard manager record everything I copy?</summary><p>No — nothing is captured in the background. A clip exists only when you explicitly save one.</p></details>
     <details><summary>Is there sync or a mobile app?</summary><p>No. Offline is a deliberate design choice, not a missing feature — your data never lives on someone else's server.</p></details>
-    <details><summary>Which platforms does it run on?</summary><p><b>Windows</b> 10 (1809+) and 11, x64 and ARM64 — via the <a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>. <b>macOS</b> 10.15+, Apple Silicon and Intel — via <a href="download.html">brew or DMG</a>. The Mac build is unsigned, so first launch needs one approval in System Settings → Privacy &amp; Security → <b>Open Anyway</b> (<a href="download.html#mac-first-launch">guide</a>).</p></details>
+    <details><summary>Which platforms does it run on?</summary><p><b>Windows</b> 10 (1809+) and 11, x64 and ARM64 — via the <a href="https://apps.microsoft.com/detail/9P67BLH3H7P0">Microsoft Store</a>. A <b>macOS</b> version is coming soon.</p></details>
     <details><summary>How do I report a bug or request a feature?</summary><p>Use the in-app ? help panel, or <a href="https://github.com/nimansoftware/trakisilo-site/issues">open an issue</a> — feedback lands directly with the developer.</p></details>
   </div>
 </section>
@@ -278,7 +274,6 @@
     <p class="lead" style="margin:14px auto 28px">Free forever · installs in seconds · nothing to sign up for</p>
     <div class="cta-row">
       <a class="cta-win" href="https://apps.microsoft.com/detail/9P67BLH3H7P0"><img class="badge-store" src="assets/ms-badge.svg" alt="Get it from Microsoft" width="190" height="52" /></a>
-      <a class="dl-btn cta-mac" href="download.html">Download for Mac</a>
     </div>
   </div>
 </section>
@@ -294,6 +289,6 @@
   </footer>
 </div>
 
-<script src="assets/site.js?v=20261203-2" defer></script>
+<script src="assets/site.js?v=20261204-1" defer></script>
 </body>
 </html>

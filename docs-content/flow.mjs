@@ -33,7 +33,7 @@ export const flowSections = [
 <li>Press Enter to paste the selected clip.</li>
 <li>Change the combination in Settings → General → Quick-paste shortcut if it conflicts with another app.</li>
 </ol>
-<p>The picker works even when Trakisilo is not focused. On macOS, automatic pasting into the previous app needs Accessibility permission; the picker links to the relevant setting. Copy mode — <kbd>⌘↩</kbd> or Option-click — places the clip on the clipboard and does not need that permission. The download page includes a illustrated macOS permission walkthrough.</p>
+<p>The picker works even when Trakisilo is not focused. On macOS, automatic pasting into the previous app needs Accessibility permission; the picker links to the relevant setting. Copy mode — <kbd>⌘↩</kbd> or Option-click — places the clip on the clipboard and does not need that permission.</p>
 <h2 id="menus-tray">Paste menus and tray</h2>
 <p>Paste menus are curated clip menus for instant access from the menu bar or tray. Open Clips ⋮ → <b>Paste menus</b> to manage them. Menus can be reordered in the editor's menu strip; the first menu feeds the tray.</p>
 <p>Closing the Trakisilo window keeps the app running in the tray so quick paste and menus remain available. Use the tray's Open, Restart, or Quit actions to manage the background app deliberately.</p>
