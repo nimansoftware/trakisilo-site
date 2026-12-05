@@ -721,6 +721,11 @@ kbd {
 .blog-series-order a:hover { color: var(--text); }
 .blog-series-order b { color: var(--text); font-weight: 650; }
 
+/* blog surfaced elsewhere */
+.home-stories { max-width: 880px; margin: 0 auto; }
+.feat-story { margin: 16px 0 0; font-size: 13.5px; }
+.feat-story a { font-weight: 700; }
+
 /* article */
 .post-main { padding: 32px 24px 72px; }
 .post-article { max-width: 760px; margin: 0 auto; }
