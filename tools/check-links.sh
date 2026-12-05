@@ -11,6 +11,7 @@ cd "$HERE"
 
 python3 - <<'PY' > /tmp/site-links.txt
 from html.parser import HTMLParser
+import re
 from pathlib import Path
 from urllib.parse import urldefrag, unquote
 
@@ -66,7 +67,7 @@ for page, raw in rows:
         if raw[1:] not in scans[page].ids:
             print('BADFRAG', raw)
         continue
-    if raw.startswith(('https://github.com/nkunal1992/Trakisilo/', 'http://github.com/nkunal1992/Trakisilo/')) or raw in ('https://github.com/nkunal1992/Trakisilo', 'http://github.com/nkunal1992/Trakisilo'):
+    if re.match(r'^https?://github\.com/[^/]+/Trakisilo(?:/|$)', raw):
         print('PRIVATE-LINK', raw)
         continue
     if raw.startswith(('http://', 'https://', 'mailto:', 'tel:', 'data:', 'javascript:')):

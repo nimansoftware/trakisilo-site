@@ -17,7 +17,7 @@ export const startSections = [
 <ol class="doc-steps">
 <li>Open the <a href="../download.html">download page</a>.</li>
 <li>On Windows, install from the Microsoft Store. Windows 10 version 1809 or later and Windows 11 are supported on x64 and ARM64.</li>
-<li>macOS is coming soon — the Mac version will appear on the download page when it is ready.</li>
+<li>On macOS, install the universal DMG or use Homebrew. macOS 10.15 or later is supported on Apple Silicon and Intel; the unsigned build needs one first-launch approval.</li>
 </ol>
 <h2 id="workspace">2. Understand the workspace</h2>
 <p>The left activity rail is the top-level navigation. Board, Chronicle, Clips, Calendar, Time, and Processes are separate views; Settings and Help sit at the bottom of the same rail. Inside Board, a second rail lists your boards and board groups.</p>

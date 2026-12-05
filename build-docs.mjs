@@ -219,6 +219,7 @@ function sitemap() {
     ['guide.html', '0.8'],
     ['docs.html', '0.9'],
     ['blog.html', '0.7'],
+    ['roadmap.html', '0.7'],
     ['release-notes.html', '0.6'],
     ['privacy.html', '0.3'],
     ['blog/why-trakisilo.html', '0.8'],
