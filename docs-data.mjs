@@ -3,5 +3,5 @@ import { workSections } from './docs-content/work.mjs'
 import { flowSections } from './docs-content/flow.mjs'
 import { referenceSections } from './docs-content/reference.mjs'
 
-export const updatedFor = '2.1.18'
+export const updatedFor = '2.1.20'
 export const sections = [...startSections, ...workSections, ...flowSections, ...referenceSections]
